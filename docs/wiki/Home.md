@@ -24,4 +24,4 @@ The Machine Learning Super Lab has 59 lessons, 17 reference chapters, and execut
 
 New to machine learning? Begin with [Tiny AI — AI for Curious Minds](https://from-number-boxes-to-tiny-ai.ericazelic.chatgpt.site).
 
-These pages also ship in `docs/wiki/` in the repository download. For dated test results, use [VERIFICATION.md](../../VERIFICATION.md); documentation changes are not additional runtime validation.
+These pages also ship in `docs/wiki/` in the repository download. For dated test results, use [VERIFICATION.md](../upstream-archive/VERIFICATION.md); documentation changes are not additional runtime validation.

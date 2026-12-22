@@ -14,4 +14,4 @@ An existing environment can be reused through `SML_LAB_PYTHON`. Set it in the sa
 
 Stop the lab and take a VM snapshot before changing packages. Export notes and back up wanted experiment outputs separately before reverting: a snapshot restore also rolls back guest files and browser progress created afterward. Recreate `.venv` inside a new guest rather than copying a host environment across operating systems.
 
-For folder migration and old launchers, follow [Upgrade to Midnight](../../UPGRADE.md).
+For folder migration and old launchers, follow [Upgrade to Midnight](../upstream-archive/UPGRADE.md).

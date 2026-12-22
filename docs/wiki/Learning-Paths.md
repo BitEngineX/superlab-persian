@@ -40,7 +40,7 @@ The **language model atlas** explains that language models are part of machine l
 | [Optional QLoRA extension](../../course/QLoRA-and-Cloud.md) | Real NormalFloat4 adaptation, hardware prerequisites, and a cloud cost worksheet |
 | [Additional build plans](../../course/Concept-Build-Plans.md) | Clearly labeled Concept projects |
 | [Vast.ai guide](../../course/Vast-ai-Lab.md) | Optional rental, hardware verification, private connection, cost, backup, and cleanup |
-| [Verification](../../VERIFICATION.md) | What was actually run and what remains untested |
+| [Verification](../upstream-archive/VERIFICATION.md) | What was actually run and what remains untested |
 
 The website is the best place to follow workbook links such as `#lesson/...` and `#ref/...`; those are application routes rather than GitHub page anchors. Markdown files remain useful for reading and exporting.
 

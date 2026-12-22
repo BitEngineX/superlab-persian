@@ -33,7 +33,7 @@ echo.
 echo winget install --exact --id Python.Python.3.12 --source winget --scope user
 echo.
 echo Then close the terminal, reopen it, and double-click this launcher.
-echo Read WINDOWS-SETUP.md for custom installation locations and troubleshooting.
+echo Read docs\upstream-archive\WINDOWS-SETUP.md for custom installation locations and troubleshooting.
 pause
 exit /b 1
 :finished

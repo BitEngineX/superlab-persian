@@ -266,8 +266,8 @@ html[lang='fa'] textarea.evidence-input{line-height:1.9}
 html[lang='fa'] .lesson-note,
 html[lang='fa'] .fineprint{line-height:1.8}
 /* اعداد فارسی در متن‌های رابط، اما نه در کد */
-html[lang='fa'] .stat-value,
-html[lang='fa'] .metric{font-variant-numeric:tabular-nums}
+/* رقم‌های تناسبی و بدون فاصلهٔ منفی، تا «۱۷» از هم جدا نیفتد و حروف به هم بچسبند */
+html[lang='fa'] .stat-value{letter-spacing:0}
 
 /* ---------- ۹) متن انگلیسیِ درس‌های در حال ترجمه، چپ‌به‌راست بماند ---------- */
 html[lang='fa'] .reading-en{direction:ltr;text-align:left}

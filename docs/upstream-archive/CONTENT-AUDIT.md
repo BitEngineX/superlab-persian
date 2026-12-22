@@ -85,4 +85,4 @@ Every row includes reference matching. “Checked” records review, not proof t
 | 57 | Serve a model and measure when tokens arrive (`streaming-service`) | Corrected timing-probe labels/data cards and first-token timestamp connection; serial timing is not a load test. | 3 |
 | 58 | Defend a complete language-model engineering decision (`modern-capstone`) | Corrected validation feedback versus a single frozen final assessment; rejection requires fresh final evidence. | 3 |
 
-The source annotations are maintained in [lesson_references.json](lesson_references.json), rendered at the end of each lesson, and collected in [Annotated lesson references](course/Annotated-Lesson-References.md). The broader chronological reading page remains [Research landmarks](course/Research-Landmarks.md).
+The source annotations are maintained in [lesson_references.json](../../lesson_references.json), rendered at the end of each lesson, and collected in [Annotated lesson references](../../course/Annotated-Lesson-References.md). The broader chronological reading page remains [Research landmarks](../../course/Research-Landmarks.md).

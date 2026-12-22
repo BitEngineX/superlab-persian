@@ -13,13 +13,24 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'lab'))
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'tools'))
 import torch
+import fa_svg
 import foundations
 import lab
 import mechanisms
 import modern_lab
 from modern_evaluation import CASE_BANKS
 import server
+
+def persian_svg(rel):
+    """Run tools/fa_svg.py on a copy of the course image and return the result."""
+    with tempfile.TemporaryDirectory() as tmp, patch.object(fa_svg, 'PUB', Path(tmp)):
+        target = Path(tmp) / rel
+        target.parent.mkdir(parents=True)
+        target.write_bytes((ROOT / 'course' / rel).read_bytes())
+        fa_svg.translate_file(rel, fa_svg.load_map().get(rel, {}))
+        return target.read_bytes()
 
 class ContentAuditTests(unittest.TestCase):
     def test_every_lesson_ends_in_multiple_distinct_annotated_sources(self):
@@ -43,8 +54,9 @@ class ContentAuditTests(unittest.TestCase):
         for lesson in lessons:
             images = re.findall(r'<img[^>]+src="([^"]+)"', lesson['html'])
             self.assertEqual(images, [f"/images/expanded/foundations/{lesson['id']}.svg"])
-            self.assertEqual((ROOT/'public'/images[0].lstrip('/')).read_bytes(),
-                             (ROOT/'course'/images[0].lstrip('/')).read_bytes())
+            # Persian edition: the published image is this lesson's course image with translated text.
+            rel = images[0].lstrip('/')
+            self.assertEqual((ROOT/'public'/rel).read_bytes(), persian_svg(rel))
 
     def test_numerical_exercises_compute_the_stated_update_and_precision(self):
         result = mechanisms.math_demo()['one_weight_update']

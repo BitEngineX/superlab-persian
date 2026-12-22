@@ -2,6 +2,8 @@
 import html
 import json
 import re
+import subprocess
+import sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
@@ -160,7 +162,7 @@ def main():
         'lab-workflow':{'title':'Run, compare, save, and explain','html':render((ROOT/'course/Lab-Workflow.md').read_text(encoding='utf-8'))},
         'build-plans':{'title':'More model build plans','html':render((ROOT/'course/Concept-Build-Plans.md').read_text(encoding='utf-8'))},
         'ml-atlas':{'title':'Machine learning atlas','html':render(atlas_markdown())},
-        'windows':{'title':'Windows installation','html':render((ROOT/'WINDOWS-SETUP.md').read_text(encoding='utf-8'))},
+        'windows':{'title':'Windows installation','html':render((ROOT/'docs/upstream-archive/WINDOWS-SETUP.md').read_text(encoding='utf-8'))},
         'foundations':{'title':'Start with the concepts','html':section('Before the laboratories','A decision algorithm','The learning algorithm')},
         'families':{'title':'Language model atlas','html':render('**Concept** — A representative map of language modeling within machine learning. Implementation links state exactly which exercises run in this package.')+section('Language models are machine learning','Model families explained','How specialization','Reference map')},
         'glossary':{'title':'Every abbreviation, explained','html':render(glossary)},
@@ -178,8 +180,10 @@ def main():
     for entry in [*lessons,*data['references'].values()]:
         entry['html']=website_lab_numbers(entry['html'])
     data['welcome']=website_lab_numbers(data['welcome'])
-    (ROOT/'public/course.json').write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
     assert all(x['html'] for x in lessons)
+    # Persian edition: this is the English source. tools/build_fa.py turns it into the site catalog.
+    (ROOT/'content/course.en.json').write_text(json.dumps(data,ensure_ascii=False),encoding='utf-8')
     print('Built',len(lessons),'complete lessons and',len(data['references']),'reference chapters.')
+    subprocess.run([sys.executable,str(ROOT/'tools/build_fa.py')],check=True)
 
 if __name__=='__main__':main()

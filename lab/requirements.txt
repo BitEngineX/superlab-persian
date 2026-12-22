@@ -1,4 +1,4 @@
-# Security test candidate; see SECURITY-TESTING.md for verification limits.
+# Security test candidate; see docs/upstream-archive/SECURITY-TESTING.md for verification limits.
 # Windows CPU installation uses requirements-windows-cpu.lock instead.
 transformers==5.23.0
 peft==0.21.3
