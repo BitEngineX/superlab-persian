@@ -19,7 +19,8 @@
   const palette={encoder:'#efbd70',decoder:'#70dcc5',cross:'#9bb7ff',ffn:'#bf9beb',norm:'#8296b1',output:'#f2b1d1'};
   const pattern={encoder:['enc-attention','enc-norm-1','enc-ffn','enc-norm-2'],decoder:['dec-attention','dec-norm-1','cross','dec-norm-2','dec-ffn','dec-norm-3']};
   const layerKey=p=>p.layer?`${p.stack}:${p.layer}`:'';
-  const layerName=key=>{const [stack,n]=key.split(':');return `${stack==='encoder'?'کدگذار':'کدگشا'} · لایهٔ ${n}`};
+  const fa=v=>String(v).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+  const layerName=key=>{const [stack,n]=key.split(':');return `${stack==='encoder'?'کدگذار':'کدگشا'} · لایهٔ ${fa(n)}`};
   const shortNames={'source':'منبع + موقعیت','target':'پیشوند + موقعیت','enc-attention':'خودتوجهی','enc-norm-1':'جمع + نرمال','enc-norm-2':'جمع + نرمال','enc-ffn':'پیشرو','dec-attention':'توجه ماسک‌دار','dec-norm-1':'جمع + نرمال','dec-norm-2':'جمع + نرمال','dec-norm-3':'جمع + نرمال','cross':'توجه متقابل','dec-ffn':'پیشرو','output':'خطی + softmax'};
   function buildModel(){
     const parts=[],edges=[],layers=[];
@@ -68,8 +69,8 @@
       const originalInput=model.edges.find(e=>e.kind==='main'&&e.to===bottom.id).from;
       const originalOutput=model.edges.find(e=>e.kind==='main'&&e.from===top.id)?.to||'context-encoder-memory';
       const outside=(id,label,x,y,family)=>({id,label,x,y,z:0,dx:1.25,dy:.17,dz:.5,family,context:true,stack:group.stack,layer:0,templateId:'context'});
-      nodes.push(outside(originalInput,group.number===1?'تعبیه‌ها + موقعیت‌ها':`از لایهٔ ${group.number-1} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,bottom.x,bottom.y-1.15,group.stack));
-      nodes.push(outside(originalOutput,group.number===6?(group.stack==='encoder'?'حافظهٔ نهایی کدگذار':'به خطی + softmax'):`به لایهٔ ${group.number+1} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,top.x,top.y+1.15,group.stack));
+      nodes.push(outside(originalInput,group.number===1?'تعبیه‌ها + موقعیت‌ها':`از لایهٔ ${fa(group.number-1)} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,bottom.x,bottom.y-1.15,group.stack));
+      nodes.push(outside(originalOutput,group.number===6?(group.stack==='encoder'?'حافظهٔ نهایی کدگذار':'به خطی + softmax'):`به لایهٔ ${fa(group.number+1)} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,top.x,top.y+1.15,group.stack));
       if(group.stack==='decoder')nodes.push(outside('encoder-6-enc-norm-2','حافظهٔ نهایی کدگذار',-3.3,-.5,'encoder'));
       const ids=new Set(nodes.map(p=>p.id));edges=model.edges.filter(e=>ids.has(e.from)&&ids.has(e.to));
       if(originalOutput==='context-encoder-memory')edges.push({from:top.id,to:originalOutput,kind:'main'});
@@ -92,12 +93,12 @@
     const host=document.createElement('section');host.className='tx-explorer';host.setAttribute('aria-label','کاوشگر تعاملی ترنسفورمر');
     const componentOptions=()=>['source','target','output'].map(id=>parts.find(p=>p.id===id)).map(p=>`<option value="${p.id}">${p.label}</option>`).join('')+model.layers.map(l=>`<optgroup label="${layerName(l.key)}">${l.ids.map(id=>{const p=parts.find(p=>p.id===id);return `<option value="${id}">${p.label}</option>`}).join('')}</optgroup>`).join('');
     host.innerHTML=`<div class="tx-heading"><div><span class="tx-kicker">درون ترنسفورمر ۲۰۱۷</span><h2>کل مدل. لایه به لایه.</h2><p>شش بلوک کدگذار و شش بلوک کدگشا در عمق گسترده شده‌اند. عملیات درون هر بلوک از پایین به بالا اجرا می‌شود.</p></div><span class="tx-badge">۱۲ لایه · ۶۳ جزء</span></div>
-      <div class="tx-layer-nav"><button type="button" class="tx-overview" data-tx="all" aria-pressed="true">کل مدل</button><div class="tx-layer-rows">${['encoder','decoder'].map(stack=>`<div><span>${stack==='encoder'?'کدگذار':'کدگشا'}</span>${model.layers.filter(l=>l.stack===stack).map(l=>`<button type="button" data-layer="${l.key}" aria-label="بررسی ${layerName(l.key)}" aria-pressed="false">${l.number}</button>`).join('')}</div>`).join('')}</div><p>یک لایه را انتخاب کنید تا مسیرهای توجه، شبکهٔ پیشرو و اتصال‌های باقی‌ماندهٔ آن باز شود.</p></div>
+      <div class="tx-layer-nav"><button type="button" class="tx-overview" data-tx="all" aria-pressed="true">کل مدل</button><div class="tx-layer-rows">${['encoder','decoder'].map(stack=>`<div><span>${stack==='encoder'?'کدگذار':'کدگشا'}</span>${model.layers.filter(l=>l.stack===stack).map(l=>`<button type="button" data-layer="${l.key}" aria-label="بررسی ${layerName(l.key)}" aria-pressed="false">${fa(l.number)}</button>`).join('')}</div>`).join('')}</div><p>یک لایه را انتخاب کنید تا مسیرهای توجه، شبکهٔ پیشرو و اتصال‌های باقی‌ماندهٔ آن باز شود.</p></div>
       <div class="tx-stage"><canvas tabindex="0" aria-label="ترنسفورمر سه‌بعدی با شش لایهٔ کدگذار و شش لایهٔ کدگشا. کلیدهای جهت می‌چرخانند، Shift و جهت جابه‌جا می‌کنند، + و − بزرگ‌نمایی می‌کنند و Home بازنشانی می‌کند. دکمه‌های لایه و منوی اجزا انتخاب با صفحه‌کلید را ممکن می‌کنند." aria-describedby="tx-help"></canvas><p class="tx-canvas-fallback" hidden>مرورگر شما نمی‌تواند نمای سه‌بعدی را ترسیم کند. از دکمه‌های لایه، منوی اجزا و فعالیت عددی زیر استفاده کنید.</p><div class="tx-stage-legend" aria-hidden="true"><span>● توجه کدگذار</span><span>● توجه کدگشا</span><span>● توجه متقابل</span><span>● شبکهٔ پیشرو</span><span>● جمع و نرمال</span></div><div class="tx-stage-caption" role="status">لایهٔ ۱ در جلو ← لایهٔ ۶ در عقب · ۶ بلوک در هر پشته</div></div>
       <div class="tx-toolbar" aria-label="کنترل‌های نمای سه‌بعدی"><button type="button" data-tx="in" aria-label="بزرگ‌نمایی">＋</button><button type="button" data-tx="out" aria-label="کوچک‌نمایی">−</button><button type="button" data-tx="reset">بازنشانی نما</button><button type="button" data-tx="front">نمای روبه‌رو</button><label><input type="checkbox" id="tx-spread"> جداسازی لایه‌های عمقی</label><label><input type="checkbox" id="tx-labels" checked> برچسب‌ها</label><label><input type="checkbox" id="tx-connections" checked> اتصال‌ها</label><output id="tx-zoom" aria-label="سطح بزرگ‌نمایی">۱۰۰٪</output></div>
       <p class="tx-help" id="tx-help">بکشید تا بچرخد · با Shift و کشیدن یا کشیدن با کلید راست جابه‌جا کنید · با اسکرول بزرگ‌نمایی کنید · لمسی: یک انگشت می‌چرخاند، دو انگشت جابه‌جا و بزرگ‌نمایی می‌کند. صفحه‌کلید: کلیدهای جهت می‌چرخانند، Shift + جهت جابه‌جا می‌کند، + / − بزرگ‌نمایی و Home بازنشانی می‌کند. در نمای روبه‌رو لایه‌های عمقی روی هم می‌افتند؛ برای دیدن فاصلهٔ آن‌ها بچرخانید.</p>
       <div class="tx-tour"><div><span class="tx-kicker">محاسبه را دنبال کنید</span><p id="tx-tour-status" aria-live="polite"></p></div><button type="button" data-tx="previous" aria-label="جزء قبلی">جزء قبلی →</button><button type="button" data-tx="next" aria-label="جزء بعدی">جزء بعدی ←</button></div>
-      <div class="tx-inspect"><div><label for="tx-component">یک جزء را بررسی کنید</label><select id="tx-component">${componentOptions()}</select><button type="button" data-tx="detail" class="tx-detail-button">بازکردن لایهٔ انتخاب‌شده</button><p class="tx-model-note">هندسهٔ شماتیک است، نه فعال‌سازی واقعی یا اندازهٔ واقعی پارامترها. پیوندهای نارنجی حافظهٔ نهایی کدگذار را به هر لایهٔ کدگشا می‌رسانند. مسیرهای خط‌چین در نمای جزئیات، جمع‌های باقی‌مانده هستند.</p></div><div class="tx-detail" aria-live="polite"><span id="tx-family"></span><h3 id="tx-part-title"></h3><p id="tx-part-description"></p><div id="tx-heads" hidden><span>۸ سَر توجه موازی</span><div>${Array.from({length:8},(_,i)=>`<i>${i+1}</i>`).join('')}</div><small>هر سَر تصویرهای پرسش، کلید و مقدار خودش را دارد. خروجی آن‌ها را به هم بچسبانید و سپس تصویر کنید.</small></div></div></div>
+      <div class="tx-inspect"><div><label for="tx-component">یک جزء را بررسی کنید</label><select id="tx-component">${componentOptions()}</select><button type="button" data-tx="detail" class="tx-detail-button">بازکردن لایهٔ انتخاب‌شده</button><p class="tx-model-note">هندسهٔ شماتیک است، نه فعال‌سازی واقعی یا اندازهٔ واقعی پارامترها. پیوندهای نارنجی حافظهٔ نهایی کدگذار را به هر لایهٔ کدگشا می‌رسانند. مسیرهای خط‌چین در نمای جزئیات، جمع‌های باقی‌مانده هستند.</p></div><div class="tx-detail" aria-live="polite"><span id="tx-family"></span><h3 id="tx-part-title"></h3><p id="tx-part-description"></p><div id="tx-heads" hidden><span>۸ سَر توجه موازی</span><div>${Array.from({length:8},(_,i)=>`<i>${fa(i+1)}</i>`).join('')}</div><small>هر سَر تصویرهای پرسش، کلید و مقدار خودش را دارد. خروجی آن‌ها را به هم بچسبانید و سپس تصویر کنید.</small></div></div></div>
       <div class="tx-attention"><div><span class="tx-kicker">یک سَر توجه را امتحان کنید</span><h3>کدام اطلاعات عبور می‌کند؟</h3><p>پرسش در موقعیت B: <code>q = [<output id="tx-q-value">1.0</output>, 0]</code>. کلیدها و مقدارها ثابت می‌مانند. این بردارها ساختگی‌اند و آموزش ندیده‌اند.</p><label for="tx-query">مؤلفهٔ اول پرسش</label><input type="range" id="tx-query" min="-2" max="2" value="1" step="0.1"><label class="tx-mask"><input type="checkbox" id="tx-mask"> اعمال ماسک علّی (پنهان‌کردن موقعیت آیندهٔ C)</label></div><div><div class="tx-weights" aria-label="Attention weights">${['A · گذشته','B · اکنون','C · آینده'].map((s,i)=>`<div><span>${s}</span><div class="tx-meter"><i data-weight="${i}"></i></div><output data-probability="${i}"></output></div>`).join('')}</div><p class="tx-result" role="status" aria-live="polite"></p><p class="tx-model-note">امتیازها = qKᵀ / √2؛ تابع softmax امتیازهای مجاز را به وزن تبدیل می‌کند. خروجی = جمع وزن‌دار مقدارها. بردارهای حل‌شدهٔ نمونه در درس زیر آمده است.</p></div></div>`;
     document.querySelector('.lesson-layout').before(host);
     const find=s=>host.querySelector(s),canvas=find('canvas'),stage=find('.tx-stage');
@@ -115,12 +116,12 @@
       find('#tx-component').value=id;find('#tx-family').textContent=p.layer?layerName(layerKey(p)):p.stack==='output'?'توزیع خروجی':p.stack==='encoder'?'ورودی کدگذار':'ورودی کدگشا';
       find('#tx-part-title').textContent=p.label;
       let description=p.description;
-      if(p.templateId==='enc-norm-2')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${p.layer} کدگذار را کامل می‌کند. `+(p.layer===6?'این نمایش‌های نهایی کدگذار کلیدها و مقدارها را برای توجه متقابل در همهٔ شش لایهٔ کدگشا فراهم می‌کنند.':`خروجی به لایهٔ ${p.layer+1} کدگذار می‌رود. توجه متقابل از خروجی نهایی لایهٔ ۶ استفاده می‌کند، نه از این نمایش میانی.`);
-      if(p.templateId==='dec-norm-3')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${p.layer} کدگشا را کامل می‌کند. `+(p.layer===6?'خروجی به تصویر واژگان و softmax می‌رود.':`خروجی به لایهٔ ${p.layer+1} کدگشا می‌رود که پارامترهای آموخته‌شدهٔ آن جداگانه است.`);
-      if(p.layer&&p.templateId!=='enc-norm-2'&&p.templateId!=='dec-norm-3')description+=` این لایهٔ ${p.layer} ${p.stack==='encoder'?'کدگذار':'کدگشا'} است؛ پارامترهای آن با لایه‌های دیگر به اشتراک گذاشته نمی‌شود.`;
+      if(p.templateId==='enc-norm-2')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${fa(p.layer)} کدگذار را کامل می‌کند. `+(p.layer===6?'این نمایش‌های نهایی کدگذار کلیدها و مقدارها را برای توجه متقابل در همهٔ شش لایهٔ کدگشا فراهم می‌کنند.':`خروجی به لایهٔ ${fa(p.layer+1)} کدگذار می‌رود. توجه متقابل از خروجی نهایی لایهٔ ۶ استفاده می‌کند، نه از این نمایش میانی.`);
+      if(p.templateId==='dec-norm-3')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${fa(p.layer)} کدگشا را کامل می‌کند. `+(p.layer===6?'خروجی به تصویر واژگان و softmax می‌رود.':`خروجی به لایهٔ ${fa(p.layer+1)} کدگشا می‌رود که پارامترهای آموخته‌شدهٔ آن جداگانه است.`);
+      if(p.layer&&p.templateId!=='enc-norm-2'&&p.templateId!=='dec-norm-3')description+=` این لایهٔ ${fa(p.layer)} ${p.stack==='encoder'?'کدگذار':'کدگشا'} است؛ پارامترهای آن با لایه‌های دیگر به اشتراک گذاشته نمی‌شود.`;
       find('#tx-part-description').textContent=description;find('#tx-heads').hidden=!['encoder','decoder','cross'].includes(p.family)||!p.layer;
       find('[data-tx=detail]').disabled=!p.layer;
-      const index=parts.indexOf(p);find('#tx-tour-status').textContent=`${index+1} / ${parts.length} · ${p.layer?layerName(layerKey(p))+' · ':''}${shortNames[p.templateId]}`;
+      const index=parts.indexOf(p);find('#tx-tour-status').textContent=`${fa(index+1)} / ${fa(parts.length)} · ${p.layer?layerName(layerKey(p))+' · ':''}${shortNames[p.templateId]}`;
       find('[data-tx=previous]').disabled=index===0;find('[data-tx=next]').disabled=index===parts.length-1;schedule();
     }
     function zoom(factor){camera.zoom=Math.max(.55,Math.min(3,camera.zoom*factor));find('#tx-zoom').textContent=Math.round(camera.zoom*100)+'٪';schedule();}
@@ -184,7 +185,7 @@
         if(!focus){
           for(const group of model.layers){
             const p=scene.nodes.find(n=>n.id===group.ids[0]),last=scene.nodes.find(n=>n.id===group.ids[group.ids.length-1]);
-            const left=group.stack==='encoder';label(`${left?'ک':'گ'}${group.number}`,[p.x-1.6,last.y+.68,p.z+.36],{color:left?'#efbd70':'#70dcc5',size:width<500?10:12,align:'left'});
+            const left=group.stack==='encoder';label(`${left?'ک':'گ'}${fa(group.number)}`,[p.x-1.6,last.y+.68,p.z+.36],{color:left?'#efbd70':'#70dcc5',size:width<500?10:12,align:'left'});
           }
           for(const stack of ['encoder','decoder']){
             const front=scene.nodes.filter(p=>p.stack===stack&&p.layer===1),top=front[front.length-1];
@@ -193,7 +194,7 @@
             for(const p of front)label(shortNames[p.templateId],[p.x,p.y,p.z+p.dz+.06],{color:p.family==='norm'?'#e5edf6':palette[p.family],size:width<650?10:12});
           }
           for(const id of ['source','target','output']){const p=scene.nodes.find(n=>n.id===id);label(shortNames[id],[p.x,p.y+(id==='output'?.65:-.42),p.z+.3],{size:width<650?10:12});}
-          const p=scene.nodes.find(n=>n.id===selected);if(p?.layer>1)label(`${p.stack==='encoder'?'ک':'گ'}${p.layer} · ${shortNames[p.templateId]}`,[p.x,p.y,p.z+p.dz+.06],{color:'#fff',size:width<650?10:12});
+          const p=scene.nodes.find(n=>n.id===selected);if(p?.layer>1)label(`${p.stack==='encoder'?'ک':'گ'}${fa(p.layer)} · ${shortNames[p.templateId]}`,[p.x,p.y,p.z+p.dz+.06],{color:'#fff',size:width<650?10:12});
         }else for(const p of scene.nodes)label(p.context?p.label:shortNames[p.templateId],[p.x,p.y,p.z+p.dz+.05],{color:p.id===selected?'#fff':'#d1deeb',size:width<600?9:12});
       }
     }

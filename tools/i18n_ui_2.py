@@ -36,7 +36,7 @@ PAIRS = [
 
  # --- نام لایه‌ها و نام‌های کوتاه --------------------------------------
  ("const layerName=key=>{const [stack,n]=key.split(':');return `${stack==='encoder'?'Encoder':'Decoder'} layer ${n}`};",
-  "const layerName=key=>{const [stack,n]=key.split(':');return `${stack==='encoder'?'کدگذار':'کدگشا'} · لایهٔ ${n}`};"),
+  "const fa=v=>String(v).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);\n  const layerName=key=>{const [stack,n]=key.split(':');return `${stack==='encoder'?'کدگذار':'کدگشا'} · لایهٔ ${fa(n)}`};"),
  ("const shortNames={'source':'Source + positions','target':'Prefix + positions','enc-attention':'Self-attention','enc-norm-1':'Add & Norm','enc-norm-2':'Add & Norm','enc-ffn':'Feed-forward','dec-attention':'Masked attention','dec-norm-1':'Add & Norm','dec-norm-2':'Add & Norm','dec-norm-3':'Add & Norm','cross':'Cross-attention','dec-ffn':'Feed-forward','output':'Linear + softmax'};",
   "const shortNames={'source':'منبع + موقعیت','target':'پیشوند + موقعیت','enc-attention':'خودتوجهی','enc-norm-1':'جمع + نرمال','enc-norm-2':'جمع + نرمال','enc-ffn':'پیشرو','dec-attention':'توجه ماسک‌دار','dec-norm-1':'جمع + نرمال','dec-norm-2':'جمع + نرمال','dec-norm-3':'جمع + نرمال','cross':'توجه متقابل','dec-ffn':'پیشرو','output':'خطی + softmax'};"),
  ("if(templateId==='enc-norm-2')label=layer===6?'Add & Norm → encoder memory':'Add & Norm → next encoder layer';",
@@ -46,9 +46,9 @@ PAIRS = [
 
  # --- صحنه‌سازی --------------------------------------------------------
  ("nodes.push(outside(originalInput,group.number===1?'Embeddings + positions':`From ${group.stack} layer ${group.number-1}`,bottom.x,bottom.y-1.15,group.stack));",
-  "nodes.push(outside(originalInput,group.number===1?'تعبیه‌ها + موقعیت‌ها':`از لایهٔ ${group.number-1} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,bottom.x,bottom.y-1.15,group.stack));"),
+  "nodes.push(outside(originalInput,group.number===1?'تعبیه‌ها + موقعیت‌ها':`از لایهٔ ${fa(group.number-1)} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,bottom.x,bottom.y-1.15,group.stack));"),
  ("nodes.push(outside(originalOutput,group.number===6?(group.stack==='encoder'?'Final encoder memory':'To linear + softmax'):`To ${group.stack} layer ${group.number+1}`,top.x,top.y+1.15,group.stack));",
-  "nodes.push(outside(originalOutput,group.number===6?(group.stack==='encoder'?'حافظهٔ نهایی کدگذار':'به خطی + softmax'):`به لایهٔ ${group.number+1} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,top.x,top.y+1.15,group.stack));"),
+  "nodes.push(outside(originalOutput,group.number===6?(group.stack==='encoder'?'حافظهٔ نهایی کدگذار':'به خطی + softmax'):`به لایهٔ ${fa(group.number+1)} ${group.stack==='encoder'?'کدگذار':'کدگشا'}`,top.x,top.y+1.15,group.stack));"),
  ("if(group.stack==='decoder')nodes.push(outside('encoder-6-enc-norm-2','Final encoder memory',-3.3,-.5,'encoder'));",
   "if(group.stack==='decoder')nodes.push(outside('encoder-6-enc-norm-2','حافظهٔ نهایی کدگذار',-3.3,-.5,'encoder'));"),
 
@@ -99,18 +99,18 @@ PAIRS = [
  ("find('#tx-family').textContent=p.layer?layerName(layerKey(p)).toUpperCase():p.stack==='output'?'OUTPUT DISTRIBUTION':`${p.stack.toUpperCase()} INPUT`;",
   "find('#tx-family').textContent=p.layer?layerName(layerKey(p)):p.stack==='output'?'توزیع خروجی':p.stack==='encoder'?'ورودی کدگذار':'ورودی کدگشا';"),
  ("if(p.templateId==='enc-norm-2')description=`Residual addition and layer normalization finish encoder layer ${p.layer}. `+(p.layer===6?'These final encoder representations provide keys and values to cross-attention in all six decoder layers.':`The output continues into encoder layer ${p.layer+1}. Cross-attention uses the final output of layer 6, not this intermediate representation.`);",
-  "if(p.templateId==='enc-norm-2')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${p.layer} کدگذار را کامل می‌کند. `+(p.layer===6?'این نمایش‌های نهایی کدگذار کلیدها و مقدارها را برای توجه متقابل در همهٔ شش لایهٔ کدگشا فراهم می‌کنند.':`خروجی به لایهٔ ${p.layer+1} کدگذار می‌رود. توجه متقابل از خروجی نهایی لایهٔ ۶ استفاده می‌کند، نه از این نمایش میانی.`);"),
+  "if(p.templateId==='enc-norm-2')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${fa(p.layer)} کدگذار را کامل می‌کند. `+(p.layer===6?'این نمایش‌های نهایی کدگذار کلیدها و مقدارها را برای توجه متقابل در همهٔ شش لایهٔ کدگشا فراهم می‌کنند.':`خروجی به لایهٔ ${fa(p.layer+1)} کدگذار می‌رود. توجه متقابل از خروجی نهایی لایهٔ ۶ استفاده می‌کند، نه از این نمایش میانی.`);"),
  ("if(p.templateId==='dec-norm-3')description=`Residual addition and layer normalization finish decoder layer ${p.layer}. `+(p.layer===6?'The output goes to the vocabulary projection and softmax.':`The output continues into decoder layer ${p.layer+1}, whose learned parameters are separate.`);",
-  "if(p.templateId==='dec-norm-3')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${p.layer} کدگشا را کامل می‌کند. `+(p.layer===6?'خروجی به تصویر واژگان و softmax می‌رود.':`خروجی به لایهٔ ${p.layer+1} کدگشا می‌رود که پارامترهای آموخته‌شدهٔ آن جداگانه است.`);"),
+  "if(p.templateId==='dec-norm-3')description=`جمع باقی‌مانده و نرمال‌سازی لایه، لایهٔ ${fa(p.layer)} کدگشا را کامل می‌کند. `+(p.layer===6?'خروجی به تصویر واژگان و softmax می‌رود.':`خروجی به لایهٔ ${fa(p.layer+1)} کدگشا می‌رود که پارامترهای آموخته‌شدهٔ آن جداگانه است.`);"),
  ("description+=` This is ${p.stack} layer ${p.layer}; parameters are not shared with other layers.`;",
-  "description+=` این لایهٔ ${p.layer} ${p.stack==='encoder'?'کدگذار':'کدگشا'} است؛ پارامترهای آن با لایه‌های دیگر به اشتراک گذاشته نمی‌شود.`;"),
+  "description+=` این لایهٔ ${fa(p.layer)} ${p.stack==='encoder'?'کدگذار':'کدگشا'} است؛ پارامترهای آن با لایه‌های دیگر به اشتراک گذاشته نمی‌شود.`;"),
  ("find('#tx-part-description').textContent=description;", "find('#tx-part-description').textContent=description;"),
  ("find('#tx-tour-status').textContent=`${index+1} / ${parts.length} · ${p.layer?layerName(layerKey(p))+' · ':''}${shortNames[p.templateId]}`;",
-  "find('#tx-tour-status').textContent=`${index+1} / ${parts.length} · ${p.layer?layerName(layerKey(p))+' · ':''}${shortNames[p.templateId]}`;"),
+  "find('#tx-tour-status').textContent=`${fa(index+1)} / ${fa(parts.length)} · ${p.layer?layerName(layerKey(p))+' · ':''}${shortNames[p.templateId]}`;"),
  ("find('#tx-zoom').textContent=Math.round(camera.zoom*100)+'%';", "find('#tx-zoom').textContent=Math.round(camera.zoom*100)+'٪';"),
- ("label(`${left?'E':'D'}${group.number}`,[p.x-1.6,last.y+.68,p.z+.36]", "label(`${left?'ک':'گ'}${group.number}`,[p.x-1.6,last.y+.68,p.z+.36]"),
+ ("label(`${left?'E':'D'}${group.number}`,[p.x-1.6,last.y+.68,p.z+.36]", "label(`${left?'ک':'گ'}${fa(group.number)}`,[p.x-1.6,last.y+.68,p.z+.36]"),
  ("label(`${stack.toUpperCase()} · 6 layers`,[top.x,5.7,0]", "label(`${stack==='encoder'?'کدگذار':'کدگشا'} · ۶ لایه`,[top.x,5.7,0]"),
- ("label(`${p.stack==='encoder'?'E':'D'}${p.layer} · ${shortNames[p.templateId]}`", "label(`${p.stack==='encoder'?'ک':'گ'}${p.layer} · ${shortNames[p.templateId]}`"),
+ ("label(`${p.stack==='encoder'?'E':'D'}${p.layer} · ${shortNames[p.templateId]}`", "label(`${p.stack==='encoder'?'ک':'گ'}${fa(p.layer)} · ${shortNames[p.templateId]}`"),
 
  # --- وضعیت‌ها ---------------------------------------------------------
  ("find('.tx-stage-caption').textContent=focus?`${layerName(focus)} · solid: main path · dashed: residual · orange: encoder memory`:'Layer 1 at the front → layer 6 at the back · 6 blocks per stack';",

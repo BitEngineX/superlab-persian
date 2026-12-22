@@ -92,7 +92,7 @@ PAIRS = [
  ("alt=\"${esc(r.data.experiment)}: ${esc(p)}\"", "alt=\"${esc(r.data.experiment)}: ${esc(p)}\""),
  ("<h3>Training loss · ${esc(report.path)}</h3><p>Training-objective values need task-specific evaluation. Adversarial loss alone does not measure sample quality.</p>",
   "<h3>زیان آموزش (training loss) · ${esc(report.path)}</h3><p>مقدارهای تابع هدف آموزش به ارزیابی مخصوص هر وظیفه نیاز دارند. زیان تقابلی (adversarial) به‌تنهایی کیفیت نمونه را اندازه نمی‌گیرد.</p>"),
- ("aria-label=\"Training loss over ${points.length} recorded steps\">", "aria-label=\"زیان آموزش در ${points.length} گام ثبت‌شده\">"),
+ ("aria-label=\"Training loss over ${points.length} recorded steps\">", "aria-label=\"زیان آموزش در ${faNum(points.length)} گام ثبت‌شده\">"),
  ("font-size=\"10\">First recorded step</text><text x=\"680\" y=\"170\" fill=\"var(--muted)\" font-size=\"10\">Last recorded step</text>",
   "font-size=\"10\">نخستین گام ثبت‌شده</text><text x=\"680\" y=\"170\" fill=\"var(--muted)\" font-size=\"10\">آخرین گام ثبت‌شده</text>"),
  ("toast('Diagram could not render. Its source remains available below.');", "toast('نمودار ترسیم نشد. کد منبع آن در پایین در دسترس است.');"),

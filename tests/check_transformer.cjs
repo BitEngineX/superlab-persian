@@ -63,7 +63,7 @@ assert.equal(w.document.querySelectorAll('[data-layer]').length,12);
 assert.ok(draws.some(d=>d[0]==='text'));assert.equal($('.tx-canvas-fallback').hidden,true);
 function checkOverviewLabels(){
  const texts=draws.filter(d=>d[0]==='text').map(d=>d[1]);
- for(const label of ['کدگذار · ۶ لایه','کدگشا · ۶ لایه','خودتوجهی','توجه ماسک‌دار','توجه متقابل','پیشرو','جمع + نرمال','منبع + موقعیت','پیشوند + موقعیت','خطی + softmax',...['ک','گ'].flatMap(s=>Array.from({length:6},(_,i)=>s+(i+1)))])assert.ok(texts.includes(label),`Missing default label: ${label}`);
+ for(const label of ['کدگذار · ۶ لایه','کدگشا · ۶ لایه','خودتوجهی','توجه ماسک‌دار','توجه متقابل','پیشرو','جمع + نرمال','منبع + موقعیت','پیشوند + موقعیت','خطی + softmax',...['ک','گ'].flatMap(s=>Array.from({length:6},(_,i)=>s+'۰۱۲۳۴۵۶۷۸۹'[i+1]))])assert.ok(texts.includes(label),`Missing default label: ${label}`);
  assert.equal(texts.filter(t=>t==='جمع + نرمال').length,5);
  assert.equal(texts.filter(t=>t==='پیشرو').length,2);
  assert.ok(draws.filter(d=>d[0]==='text').every(d=>d[2]>0&&d[2]<width&&d[3]>0&&d[3]<570),'Default labels must fit inside the canvas');
@@ -87,7 +87,7 @@ $('#tx-mask').click();$('#tx-query').value='0';$('#tx-query').dispatchEvent(new 
 for(const group of model.layers){
  $(`[data-layer="${group.key}"]`).click();flush();
  assert.equal($(`[data-layer="${group.key}"]`).getAttribute('aria-pressed'),'true');
- assert.ok($('.tx-stage-caption').textContent.includes((group.stack==='encoder'?'کدگذار':'کدگشا')+' · لایهٔ '+group.number));
+ assert.ok($('.tx-stage-caption').textContent.includes((group.stack==='encoder'?'کدگذار':'کدگشا')+' · لایهٔ '+'۰۱۲۳۴۵۶۷۸۹'[group.number]));
  assert.equal($('#tx-component').value,group.ids[0]);
  assert.ok(draws.some(d=>d[0]==='text'&&d[1]===(group.stack==='decoder'?'حافظهٔ نهایی کدگذار':'خودتوجهی')));
 }
