@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>آزمایشگاه جامع یادگیری ماشین — یادگیری با اجرا</title>
+  <meta name="description" content="یک دورهٔ محلی و عملی دربارهٔ مدل‌های زبانی کوچک، همراه با تمرین‌های واقعی پایتون.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css"><script src="/vendor/mermaid.min.js" defer></script><script src="/background.js" defer></script><script src="/motion.js" defer></script>
+  <link rel="stylesheet" href="/transformer.css"><script src="/transformer.js" defer></script>
+  <link rel="stylesheet" href="/persian.css">
+  <script src="/interface.js" defer></script><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="lab-atmosphere" aria-hidden="true"><video id="labBackgroundVideo" muted loop playsinline preload="metadata" poster="/media/neural-network-poster.jpg" tabindex="-1"><source src="/media/neural-network.mp4" type="video/mp4"></video></div>
+<a class="skip-link" href="#main">پرش به محتوا</a>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#home" aria-label="صفحهٔ اصلی آزمایشگاه جامع یادگیری ماشین"><span class="brandmark">آ<span>↗</span></span><span>آزمایشگاه جامع<br><strong>یادگیری ماشین<span class="brand-dot">.</span></strong></span></a>
+  <div class="workspace-label"><span class="live-dot"></span> کارگاه محلی شما</div>
+  <nav aria-label="ناوبری اصلی">
+    <a class="nav-item" data-nav="home" href="#home"><span class="nav-icon">◫</span> نمای کلی</a>
+    <a class="nav-item" data-nav="workbench" href="#workbench"><span class="nav-icon">⌘</span> میزکار پایتون</a>
+    <a class="nav-item" data-nav="results" href="#results"><span class="nav-icon">▥</span> نتایج آزمایش‌ها</a>
+  </nav>
+  <label class="search-label" for="lessonSearch">یافتن یک درس</label><input id="lessonSearch" class="lesson-search" type="search" placeholder="جست‌وجوی موضوع، کد یا مفهوم…" autocomplete="off">
+  <div class="nav-heading">مسیر یادگیری شما <span id="lessonCount">59</span></div>
+  <nav id="lessonNav" class="lesson-nav" aria-label="درس‌های دوره"></nav>
+  <div class="nav-heading">همیشه در دسترس</div>
+  <nav aria-label="مراجع دوره">
+    <a class="nav-item" data-nav="ref/lab-workflow" href="#ref/lab-workflow"><span class="nav-icon">↗</span> گردش کار آزمایش</a>
+    <a class="nav-item" data-nav="ref/modern-path" href="#ref/modern-path"><span class="nav-icon">↗</span> مسیر مهندسی مدرن</a>
+    <a class="nav-item" data-nav="ref/research-landmarks" href="#ref/research-landmarks"><span class="nav-icon">⌕</span> پژوهش‌های ماندگار</a>
+    <a class="nav-item" data-nav="ref/modern-glossary" href="#ref/modern-glossary"><span class="nav-icon">Aa</span> اصطلاحات مدرن</a>
+    <a class="nav-item" data-nav="ref/windows" href="#ref/windows"><span class="nav-icon">⊞</span> راه‌اندازی ویندوز</a>
+    <a class="nav-item" data-nav="ref/ml-atlas" href="#ref/ml-atlas"><span class="nav-icon">◇</span> اطلس یادگیری ماشین</a>
+    <a class="nav-item" data-nav="ref/families" href="#ref/families"><span class="nav-icon">◇</span> اطلس مدل‌های زبانی</a>
+    <a class="nav-item" data-nav="ref/pretrained" href="#ref/pretrained"><span class="nav-icon">↗</span> پیش‌آموزش‌دیده یا از صفر</a>
+    <a class="nav-item" data-nav="ref/synthetic-data" href="#ref/synthetic-data"><span class="nav-icon">◇</span> دادهٔ مصنوعی</a>
+    <a class="nav-item" data-nav="ref/deep-learning" href="#ref/deep-learning"><span class="nav-icon">θ</span> یادگیری عمیق</a>
+    <a class="nav-item" data-nav="ref/rag" href="#ref/rag"><span class="nav-icon">⌕</span> بازیابی و تولید</a>
+    <a class="nav-item" data-nav="ref/glossary" href="#ref/glossary"><span class="nav-icon">Aa</span> واژه‌نامهٔ سرنام‌ها</a>
+    <a class="nav-item" data-nav="ref/troubleshooting" href="#ref/troubleshooting"><span class="nav-icon">?</span> رفع اشکال</a>
+  </nav>
+  <a href="#workspace" class="sidebar-foot"><span class="mini-terminal">&gt;_</span><span>دربارهٔ این کارگاه<small id="releaseLabel">کاوشگر ترنسفورمر · ۵۹ درس</small></span></a>
+</aside>
+<div class="page-shell">
+  <header class="topbar"><div class="crumb"><button id="menuButton" class="icon-button mobile-menu" aria-label="باز و بستن ناوبری" aria-expanded="false">☰</button><strong id="breadcrumb">نمای کلی</strong></div><div class="top-actions"><a href="#workspace" id="releaseBadge" class="release-pill">۵۹ درس · کاوشگر ترنسفورمر</a><span id="runtimeBadge" class="runtime-badge">بررسی محیط اجرا</span><button id="backgroundToggle" class="button subtle small" aria-label="توقف ویدیوی پس‌زمینه">توقف حرکت</button><button id="backgroundToneToggle" class="button subtle small" aria-label="تیره‌کردن ویدیوی پس‌زمینه برای مطالعه" aria-pressed="false">تیره‌کردن ویدیو</button><button id="themeToggle" class="button subtle small" aria-label="تغییر به پوستهٔ روشن">پوستهٔ روشن</button><button id="terminalButton" class="button subtle small">&gt;_ کنسول</button></div></header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="main-footer"><span>آزمایشگاه جامع یادگیری ماشین</span><span>بفهم. اجرا کن. اثبات کن.</span><a href="/download/guide.md">راهنمای مدل زبانی ↗</a><a href="/download/foundations.md">راهنمای ساخت‌های پایه ↗</a><a href="/download/builds.md">راهنمای آموزش و بازیابی ↗</a><a href="/download/modern.md">راهنمای مهندسی مدرن ↗</a><a href="/download/research.md">مراجع پژوهشی ↗</a></footer>
+</div>
+<aside id="terminalDrawer" class="terminal-drawer" aria-label="اجراکنندهٔ محلی پایتون" hidden>
+  <div class="terminal-header"><div><span class="terminal-dot"></span> اجراکنندهٔ محلی پایتون <small>خروجی واقعی فرایند</small></div><label class="console-size">ارتفاع <input id="consoleHeight" type="range" min="200" max="600" value="300" step="20" aria-label="ارتفاع کنسول"></label><button id="closeTerminal" class="icon-button" aria-label="بستن ترمینال">×</button></div>
+  <div class="terminal-toolbar"><span id="jobState">آماده</span><div><button id="clearTerminal" class="text-button">پاک‌کردن</button><button id="exportLog" class="text-button">ذخیرهٔ گزارش</button><button id="stopJob" class="text-button stop" disabled>توقف اجرا</button></div></div>
+  <pre id="terminalOutput" aria-live="polite">به آزمایشگاه محلی خود خوش آمدید.
+یک دستور درس را اجرا کنید یا در پایین help را بنویسید.
+خروجی‌ها از پایتون روی همین رایانه می‌آیند.
+</pre>
+  <form id="commandForm" class="terminal-command"><label for="commandInput">&gt;</label><input id="commandInput" autocomplete="off" spellcheck="false" placeholder="python lab.py doctor" aria-label="دستور دوره"><button type="submit" aria-label="اجرا">↵</button></form>
+  <p class="terminal-note">ترمینال هدایت‌شده: فقط دستورهای پایتون دوره. برای کد خودتان از میزکار استفاده کنید.</p>
+</aside>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="diagramDialog" class="diagram-dialog"><div class="diagram-dialog-bar"><strong>کاوشگر نمودار</strong><div><button id="diagramZoomOut" class="button secondary small" aria-label="کوچک‌نمایی">−</button><button id="diagramZoomReset" class="button secondary small">اندازهٔ اصلی</button><button id="diagramZoomIn" class="button secondary small" aria-label="بزرگ‌نمایی">+</button><button id="diagramClose" class="icon-button" aria-label="بستن نمودار">×</button></div></div><div id="diagramCanvas" class="diagram-canvas"></div></dialog>
+<dialog id="setupDialog"><button id="closeSetup" class="dialog-close icon-button" aria-label="بستن راه‌اندازی">×</button><span class="eyebrow">راه‌اندازی یک‌بارهٔ محلی</span><h2>ابزارها را به آزمایشگاه خود بدهید.</h2><p>نصب تازهٔ محلی: این گزینه فقط نسخهٔ پردازنده‌ای PyTorch را نصب می‌کند. اگر محیط ابری آماده دارید، از گزینهٔ «افزودن بسته‌های پایه» استفاده کنید. این کار یک محیط پایتون در همین پروژه می‌سازد و بسته‌های دوره را نصب می‌کند. نخستین نصب چند صد مگابایت دانلود دارد و ممکن است چند دقیقه طول بکشد.</p><div class="setup-steps"><div><span>۱</span><p><strong>پایتون همین حالا در حال اجراست</strong><small>این سایت از مفسر پایتون نصب‌شدهٔ شما استفاده می‌کند.</small></p></div><div><span>۲</span><p><strong>محیط یادگیری را نصب کنید</strong><small>PyTorch، Transformers، scikit-learn، SciPy، Matplotlib و ابزارهای تنظیم دقیق کم‌پارامتر.</small></p></div><div><span>۳</span><p><strong>نخستین آزمایش را اجرا کنید</strong><small>وزن‌های مدل هنگام نخستین استفاده از یک checkpoint دانلود می‌شوند.</small></p></div></div><button id="confirmSetup" class="button primary full">نصب بسته‌های محلی <span>↗</span></button><p class="fineprint">از اتصال و فضای دیسک شما استفاده می‌کند. هیچ نمونهٔ ابری پرداختی ساخته نمی‌شود.</p></dialog>
+</body></html>

@@ -1,0 +1,276 @@
+/* ==========================================================================
+   لایهٔ فارسی‌سازی (Persian / RTL layer)
+   این فایل پس از styles.css و transformer.css بارگذاری می‌شود و فقط ظاهر
+   راست‌به‌چپ و تایپوگرافی فارسی را تنظیم می‌کند؛ ساختار و منطق برنامه
+   دست‌نخورده می‌ماند.
+   ========================================================================== */
+
+/* ---------- ۱) قلم فارسی میزبان‌شده به‌صورت محلی (بدون CDN) ---------- */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500 550;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- ۲) متغیرهای تایپوگرافی ---------- */
+:root{
+  --fa-sans:'Vazirmatn','Segoe UI',Tahoma,'Iranian Sans',system-ui,sans-serif;
+  --fa-mono:'Vazirmatn',Consolas,'Courier New',monospace;
+  --fa-reading:1.85;
+}
+
+html[lang='fa'] body{
+  font-family:var(--fa-sans);
+  font-size:15.5px;
+  line-height:1.75;
+  letter-spacing:0;
+  text-rendering:optimizeLegibility;
+}
+
+/* هر متنی که در طرح اصلی با Consolas و letter-spacing نمایش داده می‌شد،
+   در فارسی باید با قلم فارسی و بدون فاصله‌گذاری حروف خوانده شود. */
+html[lang='fa'] .workspace-label,
+html[lang='fa'] .nav-heading,
+html[lang='fa'] .eyebrow,
+html[lang='fa'] .tag,
+html[lang='fa'] .kind-tag,
+html[lang='fa'] .terminal-header small,
+html[lang='fa'] .nav-group>summary small,
+html[lang='fa'] .brand,
+html[lang='fa'] .hero-meta,
+html[lang='fa'] .stat-label,
+html[lang='fa'] .track-number,
+html[lang='fa'] .line-number,
+html[lang='fa'] .motion-caption,
+html[lang='fa'] .fineprint,
+html[lang='fa'] .runtime-badge,
+html[lang='fa'] .release-pill,
+html[lang='fa'] .terminal-note,
+html[lang='fa'] .card-meta,
+html[lang='fa'] .main-footer,
+html[lang='fa'] .move-caption{
+  font-family:var(--fa-sans);
+  letter-spacing:0;
+}
+
+/* برچسب‌های کوتاه بالای بخش‌ها: بدون حروف بزرگ‌نویسی، با فاصلهٔ ملایم */
+html[lang='fa'] .eyebrow,
+html[lang='fa'] .stat-label,
+html[lang='fa'] .track-number,
+html[lang='fa'] .nav-heading,
+html[lang='fa'] .workspace-label{font-size:11.5px;font-weight:600}
+
+/* ---------- ۳) جهت اسناد و بلوک‌های کد ---------- */
+html[lang='fa']{direction:rtl}
+/* کد، دستور و خروجی ترمینال همیشه چپ‌به‌راست می‌مانند تا اجرا نشکنند */
+html[lang='fa'] pre,
+html[lang='fa'] code,
+html[lang='fa'] kbd,
+html[lang='fa'] samp,
+html[lang='fa'] .editor,
+html[lang='fa'] .editor-paint,
+html[lang='fa'] .editor-lines,
+html[lang='fa'] .command-preview,
+html[lang='fa'] .filename,
+html[lang='fa'] .terminal-command input,
+html[lang='fa'] #terminalOutput,
+html[lang='fa'] .workspace-facts code,
+html[lang='fa'] .report-path,
+html[lang='fa'] .metric-grid strong,
+html[lang='fa'] .code-label{
+  font-family:Consolas,'Courier New',monospace;
+  direction:ltr;
+  text-align:left;
+  unicode-bidi:isolate;
+}
+html[lang='fa'] .code-label{font-family:var(--fa-sans)}
+html[lang='fa'] .code-line{text-align:left}
+
+/* ---------- ۴) چیدمان پایه و نوار کناری ---------- */
+html[lang='fa'] .skip-link{left:auto;right:20px}
+html[lang='fa'] .sidebar{
+  inset:0 0 0 auto;
+  border-right:0;
+  border-left:1px solid var(--line);
+}
+html[lang='fa'] .page-shell{margin-left:0;margin-right:var(--sidebar)}
+html[lang='fa'] .brandmark span{right:auto;left:4px}
+html[lang='fa'] .live-dot,
+html[lang='fa'] .status-dot{margin-right:0;margin-left:7px}
+html[lang='fa'] .nav-item{gap:10px}
+
+/* نشانگر فعال در فهرست درس‌ها: از سمت راست */
+html[lang='fa'] .lesson-link{
+  border-left:0;
+  border-right:2px solid transparent;
+  padding:10px 14px 10px 9px;
+}
+html[lang='fa'] .lesson-link.active{
+  border-left-color:transparent;
+  border-right-color:var(--cyan);
+}
+html[lang='fa'] .nav-group>summary:before{
+  content:'‹';
+  display:inline-block;
+}
+html[lang='fa'] .nav-group[open]>summary:before{transform:rotate(-90deg)}
+html[lang='fa'] .lesson-number{font-variant-numeric:tabular-nums}
+
+html[lang='fa'] .terminal-drawer{left:0;right:var(--sidebar)}
+html[lang='fa'] .terminal-header small{margin-left:0;margin-right:14px}
+html[lang='fa'] .terminal-dot{margin-right:0;margin-left:8px}
+html[lang='fa'] .console-size{margin-left:0;margin-right:auto}
+html[lang='fa'] .lab-atmosphere{inset:0 var(--sidebar) 0 0}
+html[lang='fa'] .lab-atmosphere:after{
+  background:linear-gradient(270deg,#0b1020ee 0%,#0b1020b8 32%,#0b102018 78%),linear-gradient(0deg,#0b1020e8 0%,#0b102000 52%);
+}
+html[lang='fa'][data-theme='light'] .lab-atmosphere:after{
+  background:linear-gradient(270deg,#f0f4faf5 0%,#f0f4fabb 35%,#f0f4fa45 80%),linear-gradient(0deg,#f0f4faeb 0%,#f0f4fa00 70%);
+}
+html[lang='fa'] .dialog-close{right:auto;left:12px}
+html[lang='fa'] .setup-steps>div{gap:14px}
+
+/* ---------- ۵) متن‌ها و بلوک‌های محتوایی ---------- */
+html[lang='fa'] .reading{line-height:var(--fa-reading)}
+html[lang='fa'] .reading p{margin:18px 0}
+html[lang='fa'] .reading li{padding-left:0;padding-right:4px;margin:9px 0;line-height:var(--fa-reading)}
+html[lang='fa'] .reading ul,
+html[lang='fa'] .reading ol{padding-left:0;padding-right:26px}
+html[lang='fa'] .reading h2,
+html[lang='fa'] .reading h3,
+html[lang='fa'] .reading h4{line-height:1.6;letter-spacing:0}
+html[lang='fa'] .reading h2{margin-top:34px}
+html[lang='fa'] .reading h3{margin-top:26px}
+html[lang='fa'] .reading figcaption,
+html[lang='fa'] .reading blockquote{line-height:1.8}
+html[lang='fa'] .hero h1,
+html[lang='fa'] .page-title,
+html[lang='fa'] .track-card h3,
+html[lang='fa'] .course-card h3,
+html[lang='fa'] .paper-card h2,
+html[lang='fa'] .section-heading h2,
+html[lang='fa'] .aside-card h3,
+html[lang='fa'] .workbench-guide h2{letter-spacing:0;line-height:1.45}
+
+html[lang='fa'] th{text-align:right}
+html[lang='fa'] td,
+html[lang='fa'] th{line-height:1.7}
+html[lang='fa'] .track-card,
+html[lang='fa'] .quiz-option,
+html[lang='fa'] .lesson-outline button{text-align:right}
+html[lang='fa'] .catalog>summary:after{margin-left:0;margin-right:auto}
+html[lang='fa'] .card-meta{text-align:left}
+html[lang='fa'] .resource-card>span:last-child{margin-left:0;margin-right:auto}
+html[lang='fa'] .main-footer>span:nth-child(2){margin-right:0;margin-left:auto}
+
+/* نوارهای رنگی سمت چپ بلوک‌ها به سمت راست منتقل می‌شوند */
+html[lang='fa'] .learning-callout,
+html[lang='fa'] .callout{border-left:1px solid var(--line);border-right:3px solid var(--cyan)}
+html[lang='fa'] .learning-callout.example-callout{border-right-color:var(--violet)}
+html[lang='fa'] .learning-callout.evidence-callout{border-right-color:var(--mint)}
+html[lang='fa'] .learning-callout.warning-callout,
+html[lang='fa'] .warning.callout{border-right-color:var(--amber)}
+html[lang='fa'] .success.callout{border-right-color:var(--mint)}
+html[lang='fa'] .quiz-feedback{border-left:0;border-right:3px solid var(--cyan)}
+html[lang='fa'] .result-limits{border-left:0;border-right:2px solid var(--amber);padding-left:0;padding-right:14px}
+html[lang='fa'] .runtime-callout,
+html[lang='fa'] .empty-state,
+html[lang='fa'] .practice-card,
+html[lang='fa'] .aside-card{line-height:1.8}
+
+/* خط زمان پژوهش‌ها */
+html[lang='fa'] .research-timeline{
+  border-left:0;
+  border-right:1px solid var(--line);
+  margin-left:0;
+  margin-right:10px;
+  padding-left:0;
+  padding-right:28px;
+}
+html[lang='fa'] .timeline-dot{left:auto;right:-35px}
+
+/* مسیر گام‌های ساخت */
+html[lang='fa'] .build-steps{padding-left:0;padding-right:19px}
+html[lang='fa'] .build-steps li{padding-left:0;padding-right:6px}
+
+/* ویرایشگر کد: شماره خطوط در سمت چپ می‌ماند چون کد چپ‌به‌راست است */
+html[lang='fa'] .editor-lines{
+  left:0;
+  right:auto;
+  text-align:right;
+  padding:18px 9px 18px 0;
+  border-right:1px solid var(--line)!important;
+  border-left:0!important;
+}
+html[lang='fa'] .editor-toolbar{gap:10px}
+
+/* نمودارها و جدول‌های ریاضی همیشه چپ‌به‌راست */
+html[lang='fa'] .diagram,
+html[lang='fa'] figure svg,
+html[lang='fa'] .chart-wrap svg{direction:ltr}
+
+/* ---------- ۶) صفحهٔ اصلی ---------- */
+html[lang='fa'] .hero .page-desc{line-height:1.85}
+html[lang='fa'] .hero-meta{font-family:var(--fa-sans);letter-spacing:0}
+html[lang='fa'] .route-arrow{display:inline-block}
+html[lang='fa'] .resume-strip{line-height:1.7}
+
+/* ---------- ۷) واکنش‌گرا (موبایل) ---------- */
+@media(max-width:760px){
+  html[lang='fa'] .sidebar{transform:translateX(100%)}
+  html[lang='fa'] .sidebar.open{transform:translateX(0)}
+  html[lang='fa'] .page-shell{margin-right:0}
+  html[lang='fa'] .terminal-drawer{right:0}
+  html[lang='fa'] .lab-atmosphere{inset:0}
+  html[lang='fa'] .research-timeline{margin-right:4px;padding-right:17px}
+  html[lang='fa'] .timeline-dot{right:-24px}
+  html[lang='fa'] .hero h1{font-size:33px;line-height:1.5}
+  html[lang='fa'] .page-title{font-size:27px;line-height:1.5}
+}
+@media(min-width:1700px){
+  html[lang='fa'] main{padding-left:50px;padding-right:50px}
+}
+
+/* ---------- ۸) جزئیات خوانایی ---------- */
+html[lang='fa'] .button,
+html[lang='fa'] .text-link,
+html[lang='fa'] .tab{letter-spacing:0}
+html[lang='fa'] .button{gap:8px}
+html[lang='fa'] input,
+html[lang='fa'] textarea,
+html[lang='fa'] select{font-family:var(--fa-sans)}
+html[lang='fa'] textarea.evidence-input{line-height:1.9}
+html[lang='fa'] .lesson-note,
+html[lang='fa'] .fineprint{line-height:1.8}
+/* اعداد فارسی در متن‌های رابط، اما نه در کد */
+html[lang='fa'] .stat-value,
+html[lang='fa'] .metric{font-variant-numeric:tabular-nums}
+
+/* ---------- ۹) متن انگلیسیِ درس‌های در حال ترجمه، چپ‌به‌راست بماند ---------- */
+html[lang='fa'] .reading-en{direction:ltr;text-align:left}
+html[lang='fa'] .reading-en ul,
+html[lang='fa'] .reading-en ol{padding-left:26px;padding-right:0}
+html[lang='fa'] .reading-en li{padding-left:4px;padding-right:0}

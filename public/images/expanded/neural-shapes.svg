@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1325" viewBox="0 0 1200 1325" role="img" aria-labelledby="title description">
+<title id="title">شکل‌ها را در یک شبکه دنبال کنید</title><desc id="description">سه شبکه با شکل‌های دقیق تانسور نشان داده شده‌اند. طبقه‌بند چگال رقم 64 پیکسل را به 32 واحد پنهان و سپس 10 امتیاز نگاشت می‌کند. طبقه‌بند کانولوشنی رقم، یک در هشت در هشت را از کانولوشن و تجمیع به 256 مقدار تخت‌شده و 10 امتیاز می‌برد. شبکهٔ گرافی ویژگی‌های گره و اتصال‌ها را با تجمیع همسایگی ترکیب می‌کند.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64775F"/></marker></defs>
+<rect width="1200" height="1325" fill="#F5F7F1"/>
+<text x="44" y="42.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#64775F" letter-spacing="2">MACHINE LEARNING SUPER LAB</text>
+<text x="44" y="94.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#24352B">شکل‌ها را در یک شبکه دنبال کنید</text>
+<text x="44" y="128.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">ابعاد می‌گویند هر لایه چه چیزی مصرف و چه چیزی تولید می‌کند. بُعد دسته حذف شده است.</text>
+<rect x="44" y="170" width="1112" height="244" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۱</text>
+<text x="124" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">شبکهٔ چگال</text>
+<text x="68" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یک تصویر هشت در هشت به برداری با⁦ 64 ⁩عدد تبدیل می‌شود.</text>
+<rect x="76" y="282" width="260" height="82" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="206.0" y="315.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">بردار ورودی</text>
+<text x="206.0" y="345.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">⁦64 ⁩مقدار</text>
+<rect x="465" y="282" width="260" height="82" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="595.0" y="315.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">لایهٔ پنهان</text>
+<text x="595.0" y="345.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">⁦32 ⁩فعال‌سازی</text>
+<rect x="854" y="282" width="260" height="82" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="984.0" y="315.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">لایهٔ خروجی</text>
+<text x="984.0" y="345.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">⁦10 ⁩امتیاز کلاس</text>
+<line x1="341" y1="323" x2="454" y2="323" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="730" y1="323" x2="844" y2="323" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="44" y="438" width="1112" height="419" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="461" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="484.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۲</text>
+<text x="124" y="485.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">شبکهٔ کانولوشنی</text>
+<text x="68" y="526.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">هر شکل کانال⁦ × ⁩ارتفاع⁦ × ⁩عرض است. کانولوشن‌ها از فیلتر سه در سه با پرکردن یک استفاده می‌کنند.</text>
+<rect x="76" y="550" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="206.0" y="582.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">ورودی</text>
+<text x="206.0" y="612.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">1 × 8 × 8</text>
+<rect x="465" y="550" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="595.0" y="582.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">کانولوشن</text>
+<text x="595.0" y="612.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">8 × 8 × 8</text>
+<rect x="854" y="550" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="984.0" y="582.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">تجمیع دو در دو</text>
+<text x="984.0" y="612.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">8 × 4 × 4</text>
+<line x1="341" y1="590" x2="454" y2="590" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="730" y1="590" x2="844" y2="590" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M984 632V668H206V698" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="76" y="703" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="206.0" y="735.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">کانولوشن</text>
+<text x="206.0" y="765.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">16 × 4 × 4</text>
+<rect x="465" y="703" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="595.0" y="735.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">تخت‌کردن</text>
+<text x="595.0" y="765.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">⁦256 ⁩مقدار</text>
+<rect x="854" y="703" width="260" height="80" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="984.0" y="735.125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">لایهٔ خروجی</text>
+<text x="984.0" y="765.575" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">⁦10 ⁩امتیاز کلاس</text>
+<line x1="341" y1="743" x2="454" y2="743" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="730" y1="743" x2="844" y2="743" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="76" y="826.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#64775F">تخت‌کردن تعداد را حفظ می‌کند⁦: 16 × 4 × 4 = 256. ⁩امتیازهای خروجی در صورت نیاز به احتمال تبدیل می‌شوند.</text>
+<rect x="44" y="881" width="1112" height="326" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="904" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="927.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۳</text>
+<text x="124" y="928.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">شبکهٔ گرافی</text>
+<text x="68" y="969.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">اشیاء گره می‌شوند؛ رابطه‌های معلوم یال می‌شوند. اطلاعات همسایگی تجمیع می‌شود.</text>
+<rect x="76" y="994" width="260" height="111" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="206.0" y="1028.6000000000001" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">ویژگی‌های گره</text>
+<text x="206.0" y="1056.15" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">⁦N ⁩گره⁦ × F ⁩ویژگی</text>
+<text x="206.0" y="1083.7" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">⁦+ ⁩اتصال‌های گراف</text>
+<rect x="465" y="994" width="260" height="111" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="595.0" y="1028.6000000000001" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">تجمیع همسایه‌ها</text>
+<text x="595.0" y="1056.15" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">سپس تبدیل</text>
+<text x="595.0" y="1083.7" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">⁦N ⁩گره⁦ × H ⁩ویژگی</text>
+<rect x="854" y="994" width="260" height="111" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="984.0" y="1028.6000000000001" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">پیش‌بینی برای هر گره</text>
+<text x="984.0" y="1056.15" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">⁦N ⁩گره⁦ × C ⁩امتیاز</text>
+<text x="984.0" y="1083.7" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">⁦C ⁩کلاس ممکن</text>
+<line x1="341" y1="1048" x2="454" y2="1048" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="730" y1="1048" x2="844" y2="1048" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="76" y="1163.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#64775F">⁦N = ⁩تعداد گره؛⁦ F = ⁩ویژگی‌های ورودی؛⁦ H = ⁩ویژگی‌های پنهان؛⁦ C = ⁩کلاس‌ها. این‌ها نمادند، نه سرنام.</text>
+<line x1="44" y1="1264" x2="1156" y2="1264" stroke="#DCE5D3" stroke-width="2"/>
+<text x="44" y="1295.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#64775F">معماری ساختار محاسباتی است. سیگنال یادگیری و وظیفهٔ ارزیابی انتخاب‌های جداگانه‌اند.</text>
+</svg>

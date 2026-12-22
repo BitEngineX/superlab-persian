@@ -1,0 +1,74 @@
+{
+ "images/expanded/evaluation-guide.svg": [
+  ["Classification example: 30 true positives, 10 false negatives, 5 false positives, 55 true negatives; accuracy 85 percent, precision about 85.7 percent, recall 75 percent. Regression errors of 2, minus 1, and 3 give mean absolute error 2 and root mean squared error about 2.16. Clustering silhouette measures separation, not semantic truth. Generation requires quality and diversity checks.", "مثال طبقه‌بندی: 30 مثبت درست، 10 منفی کاذب، 5 مثبت کاذب و 55 منفی درست؛ دقت 85 درصد، دقتِ مثبت تقریباً 85.7 درصد و بازخوانی 75 درصد. خطاهای رگرسیون 2، 1− و 3 میانگین خطای مطلق 2 و ریشهٔ میانگین خطای مربعی حدود 2.16 می‌دهند. سیلوئت خوشه‌بندی جدایی را می‌سنجد، نه حقیقت معنایی را. تولید به بررسی‌های کیفیت و تنوع نیاز دارد."]
+ ],
+ "images/expanded/foundations/adversarial.svg": [
+  ["Illustrative distributions show the target with half its mass near minus 2 and half near plus 2. A collapsed generator has all mass near plus 2. Curves are schematic densities, not measured outputs from the runnable lab.", "توزیع‌های نمایشی هدف را نشان می‌دهند با نیمی از جرمش نزدیک 2− و نیمی نزدیک 2+. مولد فروپاشیده همهٔ جرم را نزدیک 2+ دارد. منحنی‌ها چگالی‌های شماتیک‌اند، نه خروجی‌های اندازه‌گیری‌شدهٔ آزمایشگاه اجراشدنی."]
+ ],
+ "images/expanded/foundations/autoencoder.svg": [
+  ["An encoder maps 64 input pixels through 32 hidden values into an eight-number code. A decoder reconstructs 64 pixels. The clean original image supplies the reconstruction target; the digit category is not the target.", "کدگذار 64 پیکسل ورودی را از میان 32 مقدار پنهان به کدی هشت‌عددی نگاشت می‌کند. کدگشا 64 پیکسل را بازسازی می‌کند. تصویر اصلی پاک هدف بازسازی را تأمین می‌کند؛ دستهٔ رقم هدف نیست."]
+ ],
+ "images/expanded/foundations/bayes.svg": [
+  ["Illustrative prior fault probability is 0.1 and normal probability is 0.9. Event likelihoods 0.8 under fault and 0.1 under normal yield joint scores 0.08 and 0.09. Normalizing gives fault probability 0.08/0.17, approximately 47.1 percent.", "احتمال پیشین نمایشی عیب 0.1 و عادی 0.9 است. درست‌نمایی‌های رویداد 0.8 در حالت عیب و 0.1 در حالت عادی امتیازهای مشترک 0.08 و 0.09 می‌دهند. نرمال‌سازی احتمال عیب 0.08/0.17 یعنی تقریباً 47.1 درصد را می‌دهد."]
+ ],
+ "images/expanded/foundations/cluster.svg": [
+  ["Assigned points 1, 2 and 3 have mean 2. An illustrative old center at 1.5 moves to 2. K-means alternates assignments and center updates; geometric clusters do not automatically establish real-world categories.", "نقطه‌های تخصیص‌یافتهٔ 1، 2 و 3 میانگین 2 دارند. مرکز قدیمی نمایشی در 1.5 به 2 می‌رود. k-means تخصیص‌ها و به‌روزرسانی مرکز را به‌تناوب انجام می‌دهد؛ خوشه‌های هندسی به‌طور خودکار دسته‌های دنیای واقعی را ثابت نمی‌کنند."]
+ ],
+ "images/expanded/foundations/convolution.svg": [
+  ["A single-channel 8 by 8 image becomes eight 8 by 8 feature maps, then eight 4 by 4 pooled maps, then sixteen 4 by 4 maps. Flattening gives 256 values, followed by ten class scores.", "یک تصویر تک‌کانالهٔ 8 در 8 به هشت نقشهٔ ویژگی 8 در 8، سپس هشت نقشهٔ تجمیع‌شدهٔ 4 در 4 و بعد شانزده نقشهٔ 4 در 4 تبدیل می‌شود. تخت‌کردن 256 مقدار می‌دهد و سپس ده امتیاز کلاس."]
+ ],
+ "images/expanded/foundations/dense.svg": [
+  ["A representative network drawing shows only a subset of units, labeled with full sizes 64, 32 and 10. A nonlinear activation follows the hidden weighted sums. Each hidden neuron receives 64 weights and one bias.", "نقاشی نمایندهٔ شبکه فقط زیرمجموعه‌ای از واحدها را نشان می‌دهد و با اندازه‌های کامل 64، 32 و 10 برچسب خورده است. پس از جمع‌های وزن‌دار پنهان، یک فعال‌سازی ناخطی می‌آید. هر نورون پنهان 64 وزن و یک بایاس می‌گیرد."]
+ ],
+ "images/expanded/foundations/ensemble.svg": [
+  ["Five illustrative tree votes are normal, fault, normal, normal, fault, so three of five vote normal. The bundled random forest averages tree class probabilities rather than these hard votes. Boosting instead adds a scaled correction to a current prediction function.", "پنج رأی درخت نمایشی عادی، عیب، عادی، عادی و عیب است، پس سه از پنج رأی عادی می‌دهند. جنگل تصادفی همراه، احتمال کلاس درخت‌ها را میانگین می‌گیرد، نه این رأی‌های سخت را. تقویت در عوض یک اصلاح مقیاس‌شده به تابع پیش‌بینی کنونی می‌افزاید."]
+ ],
+ "images/expanded/foundations/gaussian.svg": [
+  ["The plotted Gaussian density has mean 10 and standard deviation 2. Its interval from 10 minus 1.96 times 2 to 10 plus 1.96 times 2 is 6.08 to 13.92, conditional on the model assumptions.", "چگالی گاوسی رسم‌شده میانگین 10 و انحراف معیار 2 دارد. بازه‌اش از 10 منهای 1.96 ضرب‌در 2 تا 10 به‌علاوهٔ 1.96 ضرب‌در 2 یعنی 6.08 تا 13.92 است، به‌شرط فرض‌های مدل."]
+ ],
+ "images/expanded/foundations/graph.svg": [
+  ["A service with feature vector 1,0 and neighbors 0,1 and 1,1 gives component sum 2,2 and an unweighted mean 2/3,2/3. The actual implementation uses degree-normalized weights and self-connections, so it need not use this unweighted mean.", "یک سرویس با بردار ویژگی 1,0 و همسایه‌های 0,1 و 1,1 جمع مؤلفه‌ای 2,2 و میانگین بدون وزن 2/3,2/3 می‌دهد. پیاده‌سازی واقعی از وزن‌های نرمال‌شده با درجه و اتصال‌های خودی استفاده می‌کند، پس لازم نیست همین میانگین بدون وزن را به کار ببرد."]
+ ],
+ "images/expanded/foundations/kernel.svg": [
+  ["Two concentric classes cannot be separated by a straight line in the original plane. Squared radius maps the inner ring near one and outer ring near four. This explicit radial illustration is not the exact radial-basis-kernel feature mapping.", "دو کلاس هم‌مرکز را در صفحهٔ اصلی نمی‌توان با یک خط مستقیم جدا کرد. مربع شعاع حلقهٔ درونی را نزدیک یک و حلقهٔ بیرونی را نزدیک چهار نگاشت می‌کند. این نمایش صریح شعاعی همان نگاشت ویژگی دقیق هستهٔ پایهٔ شعاعی نیست."]
+ ],
+ "images/expanded/foundations/linear.svg": [
+  ["Intercept 5 plus 2 times 10, 3 times 2, and 8 times 1 gives 39. An observed duration of 43 has residual 4 and squared error 16.", "عرض از مبدأ 5 به‌علاوهٔ 2 ضرب‌در 10، 3 ضرب‌در 2 و 8 ضرب‌در 1 عدد 39 می‌دهد. مدت‌زمان مشاهده‌شدهٔ 43 باقی‌ماندهٔ 4 و خطای مربعی 16 دارد."]
+ ],
+ "images/expanded/foundations/logistic.svg": [
+  ["Sigmoid score zero is probability 0.5. Score 2.20 gives approximately 0.90 and exceeds the illustrative review threshold 0.80.", "امتیاز صفر در سیگموید احتمال 0.5 است. امتیاز 2.20 تقریباً 0.90 می‌دهد و از آستانهٔ بازبینی نمایشی 0.80 فراتر می‌رود."]
+ ],
+ "images/expanded/foundations/neighbors.svg": [
+  ["A new query is connected to five selected neighbors. Three fault labels beat two normal labels. The vote fraction 3/5 is not a guarantee of a calibrated fault probability.", "یک پرس‌وجوی تازه به پنج همسایهٔ انتخاب‌شده وصل می‌شود. سه برچسب عیب بر دو برچسب عادی چیره می‌شوند. کسر رأی 3/5 تضمین احتمال عیبِ کالیبره‌شده نیست."]
+ ],
+ "images/expanded/foundations/ngram.svg": [
+  ["After server, starts appears three times and stops once. Their unsmoothed probabilities are 3/4 and 1/4. Add-one smoothing gives each vocabulary option one additional count and uses denominator four plus the vocabulary size V.", "پس از server، واژهٔ starts سه بار و stops یک بار می‌آید. احتمال‌های بدون هموارسازی‌شان 3/4 و 1/4 است. هموارسازی افزودن-یک به هر گزینهٔ واژگان یک شمارش اضافه می‌دهد و مخرج را چهار به‌علاوهٔ اندازهٔ واژگان V می‌گیرد."]
+ ],
+ "images/expanded/foundations/projection.svg": [
+  ["Points vary mainly along a diagonal principal direction. Dashed perpendicular segments show information discarded when projecting to that one direction. Principal component analysis fits directions using training data; retained variation does not guarantee predictive usefulness.", "نقطه‌ها عمدتاً در امتداد یک جهت اصلی قطری تغییر می‌کنند. پاره‌خط‌های عمود اطلاعاتی را نشان می‌دهند که در تصویرکردن روی همان یک جهت کنار گذاشته می‌شود. تحلیل مؤلفهٔ اصلی جهت‌ها را با دادهٔ آموزش برازش می‌کند؛ تغییرپذیری نگه‌داشته‌شده سودمندی پیش‌بینی‌کننده را تضمین نمی‌کند."]
+ ],
+ "images/expanded/foundations/reinforcement.svg": [
+  ["Q-learning current action value 2 is updated toward target 6 with learning rate 0.2. Twenty percent of the gap of four is 0.8, so the new value is 2.8. At a terminal goal the target contains the immediate reward without a future value.", "در یادگیری Q، ارزش-کنش کنونی 2 با نرخ یادگیری 0.2 به‌سوی هدف 6 به‌روزرسانی می‌شود. بیست درصد شکاف چهار برابر 0.8 است، پس مقدار تازه 2.8 می‌شود. در هدف پایانی، هدف فقط پاداش فوری را بدون ارزش آینده در بر دارد."]
+ ],
+ "images/expanded/foundations/tree.svg": [
+  ["A root contains six normal and four fault examples. One split creates a left branch with five normal and zero faults, and a right branch with one normal and four faults. Counts sum to the original ten.", "ریشه شش نمونهٔ عادی و چهار نمونهٔ عیب دارد. یک شکستن شاخهٔ چپ با پنج عادی و صفر عیب و شاخهٔ راست با یک عادی و چهار عیب می‌سازد. شمارش‌ها به ده نمونهٔ اصلی می‌رسند."]
+ ],
+ "images/expanded/foundations/variational.svg": [
+  ["For mean 2, standard deviation 0.5 and sampled standard-normal noise minus 1, the latent sample is 2 plus 0.5 times minus 1, which is 1.5. Training combines a reconstruction term with a weighted KL divergence to the prior.", "برای میانگین 2، انحراف معیار 0.5 و نوفهٔ نرمال استاندارد نمونه‌گیری‌شدهٔ 1−، نمونهٔ پنهان 2 به‌علاوهٔ 0.5 ضرب‌در 1− یعنی 1.5 است. آموزش یک جملهٔ بازسازی را با واگرایی KL وزن‌دار نسبت به پیشین ترکیب می‌کند."]
+ ],
+ "images/expanded/generative-comparison.svg": [
+  ["An autoencoder reconstructs its input through a bottleneck. A variational autoencoder samples a latent vector from learned mean and log variance and balances reconstruction with distribution regularization. An adversarial model trains a generator against a discriminator that sees both generated and real samples.", "خودرمزگذار ورودی‌اش را از میان یک تنگنا بازسازی می‌کند. خودرمزگذار متغیر یک بردار پنهان را از میانگین و لگاریتم واریانس یادگرفته‌شده نمونه می‌گیرد و بازسازی را با تنظیم‌گر توزیع متوازن می‌کند. مدل تقابلی یک مولد را در برابر تمایزدهنده‌ای آموزش می‌دهد که هم نمونه‌های تولیدشده و هم نمونه‌های واقعی را می‌بیند."]
+ ],
+ "images/expanded/learning-map.svg": [
+  ["Four independent dimensions describe a model: computational mechanism, learning signal, task, and adaptation or deployment. A single handwritten-digit classifier is described by all four.", "چهار بُعد مستقل یک مدل را توصیف می‌کنند: سازوکار محاسباتی، سیگنال یادگیری، وظیفه، و انطباق یا استقرار. یک طبقه‌بند تک‌وظیفه‌ای رقم دست‌نویس با هر چهار بُعد توصیف می‌شود."]
+ ],
+ "images/expanded/model-mechanisms.svg": [
+  ["Four panels illustrate weighted-sum prediction, branching tree rules, nearest-neighbor voting, and radial-basis kernel similarity. All numerical values are explicit examples, not trained production-model results.", "چهار قاب پیش‌بینی جمع-وزن‌دار، قواعد شاخه‌ای درخت، رأی‌گیری نزدیک‌ترین همسایه و شباهت هستهٔ پایهٔ شعاعی را نشان می‌دهند. همهٔ مقادیر عددی مثال‌های صریح‌اند، نه نتایج مدل تولیدی آموزش‌دیده."]
+ ],
+ "images/expanded/neural-shapes.svg": [
+  ["Three networks are shown with exact tensor shapes. A dense digit classifier maps 64 pixels to 32 hidden units to 10 scores. A convolutional digit classifier maps one by eight by eight through convolution and pooling to 256 flattened values and 10 scores. A graph network combines node features and connections with neighbor aggregation.", "سه شبکه با شکل‌های دقیق تانسور نشان داده شده‌اند. طبقه‌بند چگال رقم 64 پیکسل را به 32 واحد پنهان و سپس 10 امتیاز نگاشت می‌کند. طبقه‌بند کانولوشنی رقم، یک در هشت در هشت را از کانولوشن و تجمیع به 256 مقدار تخت‌شده و 10 امتیاز می‌برد. شبکهٔ گرافی ویژگی‌های گره و اتصال‌ها را با تجمیع همسایگی ترکیب می‌کند."]
+ ],
+ "images/expanded/split-leakage.svg": [
+  ["A dataset is split into training, validation, and test partitions. Learned preprocessing and model parameters fit the training partition. Validation informs choices; the final test is used after choices are frozen. A leakage example shows why fitting before the split leaks test information.", "یک مجموعه‌داده به بخش‌های آموزش، اعتبارسنجی و آزمون تقسیم می‌شود. پیش‌پردازش یادگرفته‌شده و پارامترهای مدل روی بخش آموزش برازش می‌شوند. اعتبارسنجی انتخاب‌ها را آگاه می‌کند؛ آزمون نهایی پس از قفل‌شدن انتخاب‌ها به کار می‌رود. یک نمونهٔ نشت نشان می‌دهد چرا برازش پیش از تقسیم اطلاعات آزمون را نشت می‌دهد."]
+ ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc">
+<title id="title">یک گروه درهم را به شاخه‌های روشن‌تر بشکنید</title><desc id="desc">ریشه شش نمونهٔ عادی و چهار نمونهٔ عیب دارد. یک شکستن شاخهٔ چپ با پنج عادی و صفر عیب و شاخهٔ راست با یک عادی و چهار عیب می‌سازد. شمارش‌ها به ده نمونهٔ اصلی می‌رسند.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#8192ae"/></marker></defs>
+<g font-family="Vazirmatn, Tahoma, 'Segoe UI', 'Noto Naskh Arabic', 'Iranian Sans', sans-serif">
+<rect x="0" y="0" width="1120" height="700" rx="18" fill="#0b1020"/>
+<text x="40" y="38" font-size="13" fill="#4ade80" font-weight="700" text-anchor="start" letter-spacing="2">مبانی⁦ / ⁩درخت</text>
+<text x="40" y="84" font-size="30" fill="#e6edf7" font-weight="700" text-anchor="start" letter-spacing="0">یک گروه درهم را به شاخه‌های روشن‌تر بشکنید</text>
+<text x="40" y="117" font-size="17" fill="#b4c1d5" font-weight="400" text-anchor="start" letter-spacing="0">شمارش‌های دقیق عادی⁦/⁩عیب را از مثال درس دنبال کنید.</text>
+<line x1="40" y1="645" x2="1080" y2="645" stroke="#344563" stroke-width="1"/>
+<text x="40" y="674" font-size="14" fill="#b4c1d5" font-weight="400" text-anchor="start" letter-spacing="0">تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید.</text>
+<rect x="380" y="155" width="360" height="135" rx="12" fill="#131c31" stroke="#344563"/>
+<text x="560" y="186" font-size="18" fill="#e6edf7" font-weight="700" text-anchor="middle" letter-spacing="0">گرهٔ شروع⁦: 10 ⁩نمونه</text>
+<circle cx="410" cy="220" r="8" fill="#4ade80"/>
+<circle cx="436" cy="220" r="8" fill="#4ade80"/>
+<circle cx="462" cy="220" r="8" fill="#4ade80"/>
+<circle cx="488" cy="220" r="8" fill="#4ade80"/>
+<circle cx="514" cy="220" r="8" fill="#4ade80"/>
+<circle cx="540" cy="220" r="8" fill="#4ade80"/>
+<circle cx="566" cy="220" r="8" fill="#fb8fa1"/>
+<circle cx="592" cy="220" r="8" fill="#fb8fa1"/>
+<circle cx="618" cy="220" r="8" fill="#fb8fa1"/>
+<circle cx="644" cy="220" r="8" fill="#fb8fa1"/>
+<text x="402" y="262" font-size="19" fill="#b4c1d5" font-weight="400" text-anchor="start" letter-spacing="0">⁦6 ⁩عادی⁦  /  4 ⁩عیب</text>
+<path d="M560 290 V330 H285 V365" fill="none" stroke="#344563" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M560 330 H835 V365" fill="none" stroke="#344563" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="315" y="337" font-size="15" fill="#b4c1d5" font-weight="400" text-anchor="middle" letter-spacing="0">شرط شکستن برقرار است</text>
+<text x="811" y="337" font-size="15" fill="#b4c1d5" font-weight="400" text-anchor="middle" letter-spacing="0">شرط برقرار نیست</text>
+<rect x="95" y="370" width="380" height="135" rx="12" fill="#131c31" stroke="#344563"/>
+<text x="285" y="401" font-size="18" fill="#e6edf7" font-weight="700" text-anchor="middle" letter-spacing="0">شاخهٔ⁦ A: 5 ⁩نمونه</text>
+<circle cx="125" cy="435" r="8" fill="#4ade80"/>
+<circle cx="151" cy="435" r="8" fill="#4ade80"/>
+<circle cx="177" cy="435" r="8" fill="#4ade80"/>
+<circle cx="203" cy="435" r="8" fill="#4ade80"/>
+<circle cx="229" cy="435" r="8" fill="#4ade80"/>
+<text x="117" y="477" font-size="19" fill="#b4c1d5" font-weight="400" text-anchor="start" letter-spacing="0">⁦5 ⁩عادی⁦  /  0 ⁩عیب</text>
+<rect x="645" y="370" width="380" height="135" rx="12" fill="#131c31" stroke="#344563"/>
+<text x="835" y="401" font-size="18" fill="#e6edf7" font-weight="700" text-anchor="middle" letter-spacing="0">شاخهٔ⁦ B: 5 ⁩نمونه</text>
+<circle cx="675" cy="435" r="8" fill="#4ade80"/>
+<circle cx="701" cy="435" r="8" fill="#fb8fa1"/>
+<circle cx="727" cy="435" r="8" fill="#fb8fa1"/>
+<circle cx="753" cy="435" r="8" fill="#fb8fa1"/>
+<circle cx="779" cy="435" r="8" fill="#fb8fa1"/>
+<text x="667" y="477" font-size="19" fill="#b4c1d5" font-weight="400" text-anchor="start" letter-spacing="0">⁦1 ⁩عادی⁦  /  4 ⁩عیب</text>
+<text x="285" y="540" font-size="23" fill="#4ade80" font-weight="700" text-anchor="middle" letter-spacing="0">همه عادی</text>
+<text x="835" y="540" font-size="23" fill="#fb8fa1" font-weight="700" text-anchor="middle" letter-spacing="0">بیشتر عیب</text>
+<rect x="95" y="555" width="930" height="82" rx="12" fill="#131c31"/>
+<rect x="95" y="555" width="4" height="82" rx="2" fill="#4ade80"/>
+<text x="115" y="584" font-size="17" fill="#e6edf7" font-weight="400" text-anchor="start" letter-spacing="0">آموزش آستانه‌های ویژگی‌ای را جست‌وجو می‌کند که ناخالصی برچسب را کم می‌کند.</text>
+<text x="115" y="609" font-size="17" fill="#e6edf7" font-weight="400" text-anchor="start" letter-spacing="0">یک شکستن روشن‌تر در آموزش همچنان به اعتبارسنجی روی نمونه‌های کنارگذاشته نیاز دارد.</text>
+</g></svg>

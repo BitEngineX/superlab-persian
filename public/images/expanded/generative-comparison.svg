@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1325" viewBox="0 0 1200 1325" role="img" aria-labelledby="title description">
+<title id="title">سه راه برای یادگیری یک ساختار مولد</title><desc id="description">خودرمزگذار ورودی‌اش را از میان یک تنگنا بازسازی می‌کند. خودرمزگذار متغیر یک بردار پنهان را از میانگین و لگاریتم واریانس یادگرفته‌شده نمونه می‌گیرد و بازسازی را با تنظیم‌گر توزیع متوازن می‌کند. مدل تقابلی یک مولد را در برابر تمایزدهنده‌ای آموزش می‌دهد که هم نمونه‌های تولیدشده و هم نمونه‌های واقعی را می‌بیند.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64775F"/></marker></defs>
+<rect width="1200" height="1325" fill="#F5F7F1"/>
+<text x="44" y="42.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#64775F" letter-spacing="2">MACHINE LEARNING SUPER LAB</text>
+<text x="44" y="94.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#24352B">سه راه برای یادگیری یک ساختار مولد</text>
+<text x="44" y="128.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">این اهداف رفتارهای متفاوتی را آموزش می‌دهند. زیان آموزش پایین نمونه‌های تولیدشدهٔ سودمند را تضمین نمی‌کند.</text>
+<rect x="44" y="170" width="1112" height="255" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۱</text>
+<text x="124" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">خودرمزگذار</text>
+<text x="68" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">سیگنال یادگیری: بازسازی ورودی پس از گذر از یک تنگنا.</text>
+<rect x="76" y="285" width="185" height="70" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="168.5" y="312.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">تصویر ورودی</text>
+<text x="168.5" y="341.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">x</text>
+<rect x="333" y="285" width="185" height="70" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="425.5" y="312.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">کدگذار</text>
+<text x="425.5" y="341.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">فشرده‌سازی</text>
+<rect x="590" y="285" width="185" height="70" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="682.5" y="312.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">بردار پنهان</text>
+<text x="682.5" y="341.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">z</text>
+<rect x="847" y="285" width="265" height="70" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="979.5" y="312.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">کدگشا</text>
+<text x="979.5" y="341.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">بازسازی⁦ x⁩</text>
+<line x1="266" y1="320" x2="323" y2="320" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="523" y1="320" x2="580" y2="320" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="780" y1="320" x2="837" y2="320" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="76" y="394.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#64775F">بازسازی را با تصویر اصلی مقایسه کنید. یک خودرمزگذار پایه پیشین نمونه‌گیری قابل اتکا تعریف نمی‌کند.</text>
+<rect x="44" y="449" width="1112" height="354" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="472" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="495.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۲</text>
+<text x="124" y="496.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">خودرمزگذار متغیر</text>
+<text x="68" y="537.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">سیگنال یادگیری: بازسازی به‌علاوهٔ جریمه‌ای که توزیع پنهان را شکل می‌دهد.</text>
+<rect x="76" y="570" width="177" height="77" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="164.5" y="601.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">تصویر ورودی</text>
+<text x="164.5" y="630.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">x</text>
+<rect x="305" y="570" width="263" height="77" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="436.5" y="601.375" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">کدگذار پیش‌بینی می‌کند</text>
+<text x="436.5" y="628.925" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">میانگین و لگاریتم واریانس</text>
+<rect x="620" y="570" width="185" height="77" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="712.5" y="601.375" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">نمونه‌گیری بردار</text>
+<text x="712.5" y="628.925" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">پنهان⁦ z⁩</text>
+<rect x="857" y="570" width="255" height="77" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="984.5" y="601.375" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">کدگشا پیش‌بینی می‌کند</text>
+<text x="984.5" y="628.925" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">بازسازی</text>
+<line x1="258" y1="608" x2="295" y2="608" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="573" y1="608" x2="610" y2="608" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="810" y1="608" x2="847" y2="608" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="76" y="696.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#24352B">قاعدهٔ نمونه‌گیری⁦: z = ⁩میانگین⁦ + exp(0.5 × ⁩لگاریتم واریانس⁦) × ⁩نوفهٔ نرمال استاندارد</text>
+<text x="76" y="745.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">جریمهٔ توزیع فضای پنهان ساختاریافته را تشویق می‌کند؛ در برابر بازسازی متوازن می‌شود.</text>
+<text x="76" y="771.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">وزن نسبی هم بازسازی‌ها و هم نمونه‌ها را تحت تأثیر می‌گذارد. هر دو را بررسی کنید، نه فقط زیان را.</text>
+<rect x="44" y="827" width="1112" height="384" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="850" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="873.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۳</text>
+<text x="124" y="874.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">شبکهٔ تقابلی مولد</text>
+<text x="68" y="915.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">سیگنال یادگیری: رقابت میان مولد و تمایزدهنده.</text>
+<rect x="76" y="948" width="185" height="68" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="168.5" y="989.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#24352B">نوفهٔ تصادفی</text>
+<rect x="334" y="948" width="235" height="68" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="451.5" y="989.35" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#24352B">مولد</text>
+<rect x="654" y="948" width="185" height="68" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="746.5" y="988.65" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">دادهٔ تولیدشده</text>
+<rect x="914" y="1019" width="198" height="74" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="1013.0" y="1049.625" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">تمایزدهنده</text>
+<text x="1013.0" y="1074.275" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">واقعی یا تولیدشده؟</text>
+<line x1="266" y1="982" x2="324" y2="982" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="574" y1="982" x2="644" y2="982" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M844 982H1013V1009" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="654" y="1092" width="185" height="68" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="746.5" y="1132.65" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#24352B">نمونه‌های واقعی</text>
+<path d="M844 1126H1013V1103" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="76" y="1082.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">تمایزدهنده را برای جداسازی دو منبع به‌روزرسانی کنید.</text>
+<text x="76" y="1108.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">مولد را برای بهترکردن نمونه‌های تولیدشده‌اش به‌روزرسانی کنید.</text>
+<text x="76" y="1189.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="start" fill="#A66947">مراقب فروپاشی مُد باشید: نمونه‌های باورپذیر می‌توانند همچنان تنوع نداشته باشند.</text>
+<line x1="44" y1="1264" x2="1156" y2="1264" stroke="#DCE5D3" stroke-width="2"/>
+<text x="44" y="1295.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#64775F">این مقایسهٔ اهداف است، نه انواع لایهٔ ناسازگار. هر سه می‌توانند از لایه‌های چگال یا کانولوشنی استفاده کنند.</text>
+</svg>

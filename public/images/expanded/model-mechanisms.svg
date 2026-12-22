@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1130" viewBox="0 0 1200 1130" role="img" aria-labelledby="title description">
+<title id="title">چهار راه برای تبدیل ورودی‌ها به پیش‌بینی</title><desc id="description">چهار قاب پیش‌بینی جمع-وزن‌دار، قواعد شاخه‌ای درخت، رأی‌گیری نزدیک‌ترین همسایه و شباهت هستهٔ پایهٔ شعاعی را نشان می‌دهند. همهٔ مقادیر عددی مثال‌های صریح‌اند، نه نتایج مدل تولیدی آموزش‌دیده.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64775F"/></marker></defs>
+<rect width="1200" height="1130" fill="#F5F7F1"/>
+<text x="44" y="42.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#64775F" letter-spacing="2">MACHINE LEARNING SUPER LAB</text>
+<text x="44" y="94.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#24352B">چهار راه برای تبدیل ورودی‌ها به پیش‌بینی</text>
+<text x="44" y="128.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یک مثال عددی هر سازوکار را مرئی می‌کند. آموزش واقعی انتخاب‌های سودمند را یاد می‌گیرد.</text>
+<rect x="44" y="170" width="534" height="385" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۱</text>
+<text x="124" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">جمع وزن‌دار</text>
+<text x="68" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">رگرسیون خطی سهم ویژگی‌ها را ترکیب می‌کند.</text>
+<rect x="69" y="284" width="141" height="61" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="139.5" y="307.75" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">2 × 1.5</text>
+<text x="139.5" y="333.85" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">ویژگی ۱</text>
+<text x="223" y="321.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#24352B">+</text>
+<rect x="251" y="284" width="141" height="61" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="321.5" y="307.75" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">3 × 0.5</text>
+<text x="321.5" y="333.85" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">ویژگی ۲</text>
+<text x="405" y="321.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#24352B">+</text>
+<rect x="432" y="284" width="120" height="61" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="492.0" y="307.75" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">1</text>
+<text x="492.0" y="333.85" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">عرض از مبدأ</text>
+<text x="311" y="408.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#24352B">3 + 1.5 + 1 = 5.5</text>
+<text x="69" y="468.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یادگیری وزن‌ها را برای کاهش خطا تنظیم می‌کند.</text>
+<text x="69" y="494.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">تفسیر به واحدهای ویژگی بستگی دارد.</text>
+<rect x="622" y="170" width="534" height="385" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="644" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="665" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۲</text>
+<text x="702" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">پرسش‌های شاخه‌ای</text>
+<text x="646" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">درخت‌های تصمیم آستانه‌های ویژگی را یاد می‌گیرند.</text>
+<rect x="771" y="270" width="235" height="43" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="888.5" y="297.8" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#24352B">تأخیر⁦ &gt; 200⁩؟</text>
+<path d="M800 313V333H724V352" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M972 313V333H1022V352" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="728" y="329.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24352B">خیر</text>
+<text x="1009" y="329.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#24352B">بله</text>
+<rect x="649" y="357" width="150" height="39" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="724.0" y="382.45" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">روتین</text>
+<rect x="916" y="357" width="212" height="39" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="1022.0" y="382.45" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">خطاها⁦ &gt; 3⁩؟</text>
+<path d="M970 396V417H900V441" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1076 396V417H1070V441" fill="none" stroke="#64775F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="879" y="413.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#24352B">خیر</text>
+<text x="1087" y="413.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#24352B">بله</text>
+<rect x="834" y="446" width="134" height="37" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="901.0" y="470.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#24352B">روتین</text>
+<rect x="993" y="446" width="139" height="37" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="1062.5" y="470.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#24352B">ارجاع</text>
+<text x="648" y="515.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#64775F">برای تأخیر⁦ = 220 ⁩و خطاها⁦ = 4⁩،</text>
+<text x="648" y="539.65" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#64775F">بله⁦ → ⁩بله⁦ → ⁩ارجاع را دنبال کنید.</text>
+<rect x="44" y="582" width="534" height="440" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="605" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="628.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۳</text>
+<text x="124" y="629.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">رأی نزدیک‌ترین همسایه</text>
+<text x="68" y="670.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">نمونه‌های نزدیک دربارهٔ برچسب رأی می‌دهند.</text>
+<circle cx="105" cy="721" r="23" fill="#C7ED91" stroke="#24352B"/>
+<text x="105" y="728.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">A</text>
+<circle cx="170" cy="703" r="23" fill="#C7ED91" stroke="#24352B"/>
+<text x="170" y="710.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">A</text>
+<circle cx="226" cy="742" r="23" fill="#C7ED91" stroke="#24352B"/>
+<text x="226" y="749.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">A</text>
+<circle cx="303" cy="709" r="23" fill="#C7ED91" stroke="#24352B"/>
+<text x="303" y="716.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">A</text>
+<circle cx="370" cy="744" r="23" fill="#EAD8C6" stroke="#24352B"/>
+<text x="370" y="751.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">B</text>
+<circle cx="435" cy="705" r="23" fill="#EAD8C6" stroke="#24352B"/>
+<text x="435" y="712.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">B</text>
+<circle cx="491" cy="751" r="23" fill="#EAD8C6" stroke="#24352B"/>
+<text x="491" y="758.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#24352B">B</text>
+<text x="69" y="821.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#24352B">⁦7 ⁩همسایه⁦: 4 ⁩برچسب⁦ A⁩،⁦ 3 ⁩برچسب⁦ B⁩</text>
+<text x="69" y="866.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">پیش‌بینی اکثریت⁦: A⁩</text>
+<text x="69" y="892.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">کسر رأی⁦: 4 ÷ 7 ≈ 0.57⁩</text>
+<text x="69" y="918.2" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">کسر رأی به‌طور خودکار</text>
+<text x="69" y="944.3" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یک احتمال کالیبره‌شده نیست.</text>
+<rect x="622" y="582" width="534" height="440" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="644" y="605" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="665" y="628.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۴</text>
+<text x="702" y="629.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">شباهت هسته‌ای</text>
+<text x="646" y="670.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یک هسته شباهت را به‌طور ضمنی می‌سنجد.</text>
+<text x="648" y="713.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24352B">شباهت پایهٔ شعاعی⁦ = exp(−γ × ⁩فاصله⁦²)⁩</text>
+<text x="648" y="739.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#24352B">⁦γ = 0.5 ⁩و نقطهٔ مرجع⁦ (1, 0) ⁩را بگیرید.</text>
+<rect x="649" y="779" width="480" height="58" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="889.0" y="813.95" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">نقطهٔ⁦ (1, 1): ⁩فاصله⁦² = 1 → ⁩شباهت⁦ 0.607⁩</text>
+<rect x="649" y="850" width="480" height="58" rx="10" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="889.0" y="884.95" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#24352B">نقطهٔ⁦ (3, 0): ⁩فاصله⁦² = 4 → ⁩شباهت⁦ 0.135⁩</text>
+<text x="649" y="947.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">یک طبقه‌بند شباهت‌ها را به نقطه‌های مرجع ترکیب</text>
+<text x="649" y="973.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">می‌کند؛ مرز حاصل می‌تواند منحنی باشد.</text>
+<line x1="44" y1="1069" x2="1156" y2="1069" stroke="#DCE5D3" stroke-width="2"/>
+<text x="44" y="1100.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#64775F">فرمول‌ها سازوکارها را نشان می‌دهند. یک مدل واقع‌گرا به دادهٔ نماینده و ارزیابی مستقل نیاز دارد.</text>
+</svg>

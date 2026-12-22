@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-labelledby="title description">
+<title id="title">چهار پرسش یک مدل را توصیف می‌کنند</title><desc id="description">چهار بُعد مستقل یک مدل را توصیف می‌کنند: سازوکار محاسباتی، سیگنال یادگیری، وظیفه، و انطباق یا استقرار. یک طبقه‌بند تک‌وظیفه‌ای رقم دست‌نویس با هر چهار بُعد توصیف می‌شود.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64775F"/></marker></defs>
+<rect width="1200" height="940" fill="#F5F7F1"/>
+<text x="44" y="42.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#64775F" letter-spacing="2">MACHINE LEARNING SUPER LAB</text>
+<text x="44" y="94.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="36" font-weight="700" text-anchor="start" fill="#24352B">چهار پرسش یک مدل را توصیف می‌کنند</text>
+<text x="44" y="128.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">از بُعدهای مستقل استفاده کنید. روش یادگیری با معماری یکی نیست.</text>
+<rect x="44" y="170" width="534" height="270" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۱</text>
+<text x="124" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">چه چیزی محاسبه می‌کند؟</text>
+<text x="68" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">سازوکار ریاضی</text>
+<text x="68" y="301.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">وزن‌های خطی · درخت‌های تصمیم</text>
+<text x="68" y="330.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">کانولوشن · توجه · بازگشت</text>
+<text x="68" y="377.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">مثال: یک شبکهٔ کانولوشنی کوچک</text>
+<text x="68" y="403.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">فیلترها را میان موقعیت‌های تصویر به اشتراک می‌گذارد.</text>
+<rect x="622" y="170" width="534" height="270" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="644" y="193" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="665" y="216.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۲</text>
+<text x="702" y="217.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">چه چیزی آموزش می‌دهد؟</text>
+<text x="646" y="258.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">منبع سیگنال یادگیری</text>
+<text x="646" y="301.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">نمونه‌های برچسب‌خورده · هدف‌های برگرفته از داده</text>
+<text x="646" y="330.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">ساختار بی‌برچسب · پاداش‌های کنش</text>
+<text x="646" y="377.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">مثال: برچسب‌های معلوم رقم</text>
+<text x="646" y="403.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">بازخورد با ناظر در آموزش فراهم می‌کنند.</text>
+<rect x="44" y="470" width="534" height="270" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="66" y="493" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="87" y="516.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۳</text>
+<text x="124" y="517.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">کار چیست؟</text>
+<text x="68" y="558.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">پیش‌بینی یا تصمیم لازم</text>
+<text x="68" y="601.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">طبقه‌بندی · رگرسیون · بازیابی</text>
+<text x="68" y="630.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">تولید · خوشه‌بندی · کنترل</text>
+<text x="68" y="677.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">مثال: تخصیص یکی از ده برچسب رقم</text>
+<text x="68" y="703.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">به یک تصویر دست‌نویس.</text>
+<rect x="622" y="470" width="534" height="270" rx="18" fill="#FFFFFF" stroke="#DCE5D3"/>
+<rect x="644" y="493" width="42" height="32" rx="8" fill="#EAF3DE" stroke="#EAF3DE"/>
+<text x="665" y="516.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#64775F">۰۴</text>
+<text x="702" y="517.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#24352B">چگونه اجرا می‌شود؟</text>
+<text x="646" y="558.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">انتخاب‌های منابع و انطباق</text>
+<text x="646" y="601.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">آموزش کامل · آداپتورها · تقطیر</text>
+<text x="646" y="630.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#24352B">کوانتیزه‌سازی · محاسبهٔ محلی یا اجاره‌ای</text>
+<text x="646" y="677.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">مثال: آموزش با اعداد دقت-کامل</text>
+<text x="646" y="703.1" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#64775F">و اجرای محلی روی پردازندهٔ مرکزی.</text>
+<rect x="44" y="785" width="1112" height="83" rx="14" fill="#EAF3DE" stroke="#DCE5D3"/>
+<text x="67" y="818.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#64775F">یک مدل می‌تواند هر چهار برچسب را داشته باشد</text>
+<text x="67" y="850.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#24352B">شبکهٔ کانولوشنی⁦ + ⁩یادگیری با ناظر⁦ + ⁩طبقه‌بندی رقم⁦ + ⁩اجرای محلی</text>
+<line x1="44" y1="879" x2="1156" y2="879" stroke="#DCE5D3" stroke-width="2"/>
+<text x="44" y="910.0" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#64775F">این‌ها پرسش‌های سازمان‌دهندهٔ سودمندند، نه یک رده‌بندی جامع یا ناسازگار.</text>
+</svg>

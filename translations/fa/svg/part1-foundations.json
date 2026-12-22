@@ -1,0 +1,896 @@
+{
+ "images/expanded/foundations/linear.svg": [
+  [
+   "FOUNDATIONS / LINEAR",
+   "مبانی / خطی"
+  ],
+  [
+   "Build a prediction from feature contributions",
+   "یک پیش‌بینی از سهم ویژگی‌ها بسازید"
+  ],
+  [
+   "The example predicts a duration from three measurements and an intercept.",
+   "مثال یک مدت‌زمان را از سه اندازه‌گیری و یک عرض از مبدأ پیش‌بینی می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Add the learned contributions",
+   "سهم‌های یادگرفته‌شده را جمع کنید"
+  ],
+  [
+   "Intercept",
+   "عرض از مبدأ"
+  ],
+  [
+   "Record count",
+   "تعداد رکورد"
+  ],
+  [
+   "Transformations",
+   "تبدیل‌ها"
+  ],
+  [
+   "Compression",
+   "فشرده‌سازی"
+  ],
+  [
+   "Running",
+   "جمع"
+  ],
+  [
+   "total",
+   "جاری"
+  ],
+  [
+   "Prediction: 5 + 20 + 6 + 8 = 39     Observed: 43",
+   "پیش‌بینی: 5 + 20 + 6 + 8 = 39     مشاهده‌شده: 43"
+  ],
+  [
+   "Residual: 43 − 39 = 4     Squared error: 4² = 16",
+   "باقی‌مانده: 43 − 39 = 4     خطای مربعی: 4² = 16"
+  ]
+ ],
+ "images/expanded/foundations/logistic.svg": [
+  [
+   "FOUNDATIONS / LOGISTIC",
+   "مبانی / لجستیک"
+  ],
+  [
+   "From a score to a probability to a decision",
+   "از امتیاز به احتمال و از احتمال به تصمیم"
+  ],
+  [
+   "The sigmoid curve maps every real-valued score into the interval (0, 1).",
+   "منحنی سیگموید هر امتیاز حقیقی را به بازهٔ (0, 1) نگاشت می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Weighted score",
+   "امتیاز وزن‌دار"
+  ],
+  [
+   "Estimated probability",
+   "احتمال تخمینی"
+  ],
+  [
+   "Review threshold: 0.80",
+   "آستانهٔ بازبینی: 0.80"
+  ],
+  [
+   "Do not flag this example.",
+   "این نمونه را علامت نزنید."
+  ],
+  [
+   "Flag this example.",
+   "این نمونه را علامت بزنید."
+  ],
+  [
+   "A probability estimate",
+   "یک احتمال تخمینی"
+  ],
+  [
+   "still needs calibration",
+   "همچنان به کالیبراسیون"
+  ],
+  [
+   "and held-out evaluation.",
+   "و ارزیابی روی دادهٔ کنارگذاشته نیاز دارد."
+  ]
+ ],
+ "images/expanded/foundations/tree.svg": [
+  [
+   "FOUNDATIONS / TREE",
+   "مبانی / درخت"
+  ],
+  [
+   "Split a mixed group into clearer branches",
+   "یک گروه درهم را به شاخه‌های روشن‌تر بشکنید"
+  ],
+  [
+   "Follow the exact normal/fault counts from the lesson example.",
+   "شمارش‌های دقیق عادی/عیب را از مثال درس دنبال کنید."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Starting node: 10 examples",
+   "گرهٔ شروع: 10 نمونه"
+  ],
+  [
+   "6 normal  /  4 faults",
+   "6 عادی  /  4 عیب"
+  ],
+  [
+   "Split condition holds",
+   "شرط شکستن برقرار است"
+  ],
+  [
+   "Condition does not hold",
+   "شرط برقرار نیست"
+  ],
+  [
+   "Branch A: 5 examples",
+   "شاخهٔ A: 5 نمونه"
+  ],
+  [
+   "5 normal  /  0 faults",
+   "5 عادی  /  0 عیب"
+  ],
+  [
+   "Branch B: 5 examples",
+   "شاخهٔ B: 5 نمونه"
+  ],
+  [
+   "1 normal  /  4 faults",
+   "1 عادی  /  4 عیب"
+  ],
+  [
+   "All normal",
+   "همه عادی"
+  ],
+  [
+   "Mostly faults",
+   "بیشتر عیب"
+  ],
+  [
+   "Training searches feature thresholds that reduce label impurity.",
+   "آموزش آستانه‌های ویژگی‌ای را جست‌وجو می‌کند که ناخالصی برچسب را کم می‌کند."
+  ],
+  [
+   "A clearer training split still needs validation on held-out examples.",
+   "یک شکستن روشن‌تر در آموزش همچنان به اعتبارسنجی روی نمونه‌های کنارگذاشته نیاز دارد."
+  ]
+ ],
+ "images/expanded/foundations/ensemble.svg": [
+  [
+   "FOUNDATIONS / ENSEMBLE",
+   "مبانی / ترکیب مدل‌ها"
+  ],
+  [
+   "Combine learners in two different ways",
+   "یادگیرنده‌ها را به دو شکل متفاوت ترکیب کنید"
+  ],
+  [
+   "A simple voting example contrasts with successive boosting corrections.",
+   "یک مثال سادهٔ رأی‌گیری در برابر اصلاح‌های پیاپی تقویت قرار می‌گیرد."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Hard-vote illustration",
+   "نمایش رأی‌گیری سخت"
+  ],
+  [
+   "3 normal  &gt;  2 fault",
+   "3 عادی  &gt;  2 عیب"
+  ],
+  [
+   "This is an illustrative hard vote.",
+   "این یک رأی‌گیری سخت نمایشی است."
+  ],
+  [
+   "The bundled forest averages class",
+   "جنگل همراه، احتمال کلاس‌ها را"
+  ],
+  [
+   "probabilities before choosing a label.",
+   "پیش از انتخاب برچسب میانگین می‌گیرد."
+  ],
+  [
+   "Boosting: improve the current model",
+   "تقویت: مدل کنونی را بهتر کنید"
+  ],
+  [
+   "Current function",
+   "تابع کنونی"
+  ],
+  [
+   "New correction",
+   "اصلاح تازه"
+  ],
+  [
+   "Updated function",
+   "تابع به‌روزشده"
+  ],
+  [
+   "η controls the correction’s contribution.",
+   "η سهم اصلاح را کنترل می‌کند."
+  ]
+ ],
+ "images/expanded/foundations/neighbors.svg": [
+  [
+   "FOUNDATIONS / NEIGHBORS",
+   "مبانی / نزدیک‌ترین همسایه‌ها"
+  ],
+  [
+   "Let nearby labeled cases vote",
+   "بگذارید نمونه‌های برچسب‌خوردهٔ نزدیک رأی بدهند"
+  ],
+  [
+   "For k = 5, the lesson’s labels are fault, normal, fault, fault, normal.",
+   "برای k = 5، برچسب‌های درس این‌ها هستند: عیب، عادی، عیب، عیب، عادی."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Standardized feature 1",
+   "ویژگی استانداردشدهٔ ۱"
+  ],
+  [
+   "Standardized feature 2",
+   "ویژگی استانداردشدهٔ ۲"
+  ],
+  [
+   "New case",
+   "نمونهٔ تازه"
+  ],
+  [
+   "Count the selected labels",
+   "برچسب‌های انتخاب‌شده را بشمارید"
+  ],
+  [
+   "Fault",
+   "عیب"
+  ],
+  [
+   "Normal",
+   "عادی"
+  ],
+  [
+   "Majority prediction: fault",
+   "پیش‌بینی اکثریت: عیب"
+  ],
+  [
+   "Vote fraction: 3 / 5 = 0.60",
+   "کسر رأی: 3 / 5 = 0.60"
+  ],
+  [
+   "This is not a calibration guarantee.",
+   "این تضمین کالیبراسیون نیست."
+  ],
+  [
+   "Scale features using training data.",
+   "ویژگی‌ها را با دادهٔ آموزش مقیاس کنید."
+  ],
+  [
+   "Otherwise units can dominate distance.",
+   "وگرنه واحدها می‌توانند بر فاصله چیره شوند."
+  ]
+ ],
+ "images/expanded/foundations/kernel.svg": [
+  [
+   "FOUNDATIONS / KERNEL",
+   "مبانی / هسته"
+  ],
+  [
+   "Curved geometry can need a richer representation",
+   "هندسهٔ منحنی می‌تواند به بازنمایی غنی‌تری نیاز داشته باشد"
+  ],
+  [
+   "Nested circles are a visual example; the runnable lab uses interleaving half-circles.",
+   "دایره‌های تودرتو یک مثال بصری‌اند؛ آزمایشگاه اجراشدنی از نیم‌دایره‌های درهم‌تنیده استفاده می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Original two-dimensional inputs",
+   "ورودی‌های دوبعدی اصلی"
+  ],
+  [
+   "Inner ring: A",
+   "حلقهٔ درونی: A"
+  ],
+  [
+   "Outer ring: B",
+   "حلقهٔ بیرونی: B"
+  ],
+  [
+   "Illustrative radius-related coordinate",
+   "مختصات نمایشی مرتبط با شعاع"
+  ],
+  [
+   "A threshold can separate them",
+   "یک آستانه می‌تواند آن‌ها را جدا کند"
+  ],
+  [
+   "A radial basis kernel supplies nonlinear similarities without this explicit radius calculation.",
+   "هستهٔ پایهٔ شعاعی شباهت‌های ناخطی را بدون این محاسبهٔ صریح شعاع فراهم می‌کند."
+  ],
+  [
+   "The sketch explains the geometry; it does not show the kernel’s exact feature map.",
+   "طرح، هندسه را توضیح می‌دهد؛ نگاشت ویژگی دقیق هسته را نشان نمی‌دهد."
+  ]
+ ],
+ "images/expanded/foundations/bayes.svg": [
+  [
+   "FOUNDATIONS / BAYES",
+   "مبانی / بیز"
+  ],
+  [
+   "Update a prior using evidence, then normalize",
+   "یک پیشین را با شواهد به‌روزرسانی کنید، سپس نرمال کنید"
+  ],
+  [
+   "A binary “unusual reading” event makes the probability arithmetic concrete.",
+   "یک رویداد دودویی «خوانش نامعمول» حساب احتمال را ملموس می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Class prior",
+   "پیشین کلاس"
+  ],
+  [
+   "Event likelihood",
+   "درست‌نمایی رویداد"
+  ],
+  [
+   "Unnormalized score",
+   "امتیاز نرمال‌نشده"
+  ],
+  [
+   "Fault",
+   "عیب"
+  ],
+  [
+   "Normal",
+   "عادی"
+  ],
+  [
+   "Normalize over both classes: 0.08 + 0.09 = 0.17",
+   "نرمال‌سازی روی هر دو کلاس: 0.08 + 0.09 = 0.17"
+  ],
+  [
+   "Posterior fault: 0.08 / 0.17 ≈ 47.1%",
+   "پسین عیب: 0.08 / 0.17 ≈ 47.1%"
+  ],
+  [
+   "Normal: ≈52.9%",
+   "عادی: ≈52.9%"
+  ]
+ ],
+ "images/expanded/foundations/cluster.svg": [
+  [
+   "FOUNDATIONS / CLUSTER",
+   "مبانی / خوشه‌بندی"
+  ],
+  [
+   "Move a cluster center to the mean of its points",
+   "مرکز خوشه را به میانگین نقطه‌هایش ببرید"
+  ],
+  [
+   "Hold the assignments fixed for this one-dimensional center update.",
+   "برای این به‌روزرسانی یک‌بعدی مرکز، تخصیص‌ها را ثابت نگه دارید."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Three assigned points",
+   "سه نقطهٔ تخصیص‌یافته"
+  ],
+  [
+   "Old center: 1.5",
+   "مرکز قبلی: 1.5"
+  ],
+  [
+   "New center: 2",
+   "مرکز تازه: 2"
+  ],
+  [
+   "(1 + 2 + 3) / 3 = 2",
+   "(1 + 2 + 3) / 3 = 2"
+  ],
+  [
+   "Assign to nearest center",
+   "به نزدیک‌ترین مرکز تخصیص دهید"
+  ],
+  [
+   "Move center to mean",
+   "مرکز را به میانگین ببرید"
+  ],
+  [
+   "Repeat",
+   "تکرار کنید"
+  ],
+  [
+   "A compact geometric grouping may still miss the meaningful groups in the real problem.",
+   "یک گروه‌بندی هندسی فشرده می‌تواند همچنان گروه‌های معنادار مسئلهٔ واقعی را از دست بدهد."
+  ]
+ ],
+ "images/expanded/foundations/projection.svg": [
+  [
+   "FOUNDATIONS / PROJECTION",
+   "مبانی / کاهش ابعاد"
+  ],
+  [
+   "Keep the direction with the most variation",
+   "جهتی را که بیشترین تغییرپذیری را دارد نگه دارید"
+  ],
+  [
+   "When two measurements rise together, one diagonal coordinate can retain their main pattern.",
+   "وقتی دو اندازه‌گیری با هم بالا می‌روند، یک مختصات قطری می‌تواند الگوی اصلی‌شان را نگه دارد."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Measurement 1",
+   "اندازه‌گیری ۱"
+  ],
+  [
+   "Measurement 2",
+   "اندازه‌گیری ۲"
+  ],
+  [
+   "Keep this direction",
+   "این جهت را نگه دارید"
+  ],
+  [
+   "Project → compress → reconstruct",
+   "تصویر → فشرده‌سازی → بازسازی"
+  ],
+  [
+   "Each point keeps one coordinate",
+   "هر نقطه یک مختصات را نگه می‌دارد"
+  ],
+  [
+   "along the principal direction.",
+   "در امتداد جهت اصلی."
+  ],
+  [
+   "2 coordinates → 1 coordinate",
+   "2 مختصات → 1 مختصات"
+  ],
+  [
+   "The perpendicular displacement",
+   "جابه‌جایی عمود"
+  ],
+  [
+   "is lost during this compression.",
+   "در این فشرده‌سازی از دست می‌رود."
+  ],
+  [
+   "Fit the directions on training data.",
+   "جهت‌ها را روی دادهٔ آموزش برازش کنید."
+  ],
+  [
+   "High variance does not necessarily",
+   "واریانس بالا لزوماً به معنای"
+  ],
+  [
+   "mean useful predictive information.",
+   "اطلاعات پیش‌بینی‌کنندهٔ سودمند نیست."
+  ]
+ ],
+ "images/expanded/foundations/dense.svg": [
+  [
+   "FOUNDATIONS / DENSE",
+   "مبانی / شبکهٔ چگال"
+  ],
+  [
+   "Turn pixels into learned hidden features",
+   "پیکسل‌ها را به ویژگی‌های پنهان یادگرفته‌شده تبدیل کنید"
+  ],
+  [
+   "An 8 × 8 digit becomes 64 inputs, then 32 hidden values, then 10 class scores.",
+   "یک رقم 8 × 8 به 64 ورودی، سپس 32 مقدار پنهان و بعد 10 امتیاز کلاس تبدیل می‌شود."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "64 inputs",
+   "64 ورودی"
+  ],
+  [
+   "32 hidden values",
+   "32 مقدار پنهان"
+  ],
+  [
+   "10 class scores",
+   "10 امتیاز کلاس"
+  ],
+  [
+   "Flatten 8 × 8 pixels",
+   "تخت‌کردن 8 × 8 پیکسل"
+  ],
+  [
+   "Weighted sum + activation",
+   "جمع وزن‌دار + فعال‌سازی"
+  ],
+  [
+   "Scores, not labels",
+   "امتیاز، نه برچسب"
+  ],
+  [
+   "Only representative units are drawn. One hidden neuron has 64 weights + 1 bias.",
+   "فقط واحدهای نماینده کشیده شده‌اند. یک نورون پنهان 64 وزن + 1 بایاس دارد."
+  ]
+ ],
+ "images/expanded/foundations/convolution.svg": [
+  [
+   "FOUNDATIONS / CONVOLUTION",
+   "مبانی / کانولوشن"
+  ],
+  [
+   "Track the image tensor through the network",
+   "تانسور تصویر را در شبکه دنبال کنید"
+  ],
+  [
+   "Shape notation is channels × height × width; flattening preserves the element count.",
+   "نمادگذاری شکل کانال × ارتفاع × عرض است؛ تخت‌کردن تعداد درایه‌ها را حفظ می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "1 / Input",
+   "۱ / ورودی"
+  ],
+  [
+   "2 / Padded convolution",
+   "۲ / کانولوشن با پرکردن"
+  ],
+  [
+   "3 / Pooling",
+   "۳ / تجمیع"
+  ],
+  [
+   "4 / Second convolution",
+   "۴ / کانولوشن دوم"
+  ],
+  [
+   "5 / Flatten",
+   "۵ / تخت‌کردن"
+  ],
+  [
+   "All values in one vector",
+   "همهٔ مقادیر در یک بردار"
+  ],
+  [
+   "6 / Classifier",
+   "۶ / طبقه‌بند"
+  ],
+  [
+   "10 class scores",
+   "10 امتیاز کلاس"
+  ],
+  [
+   "A stack is symbolic: the shape label gives the exact channel count.",
+   "پشته نمادین است: برچسب شکل تعداد دقیق کانال را می‌دهد."
+  ]
+ ],
+ "images/expanded/foundations/graph.svg": [
+  [
+   "FOUNDATIONS / GRAPH",
+   "مبانی / گراف"
+  ],
+  [
+   "Combine a node with its neighbors",
+   "یک گره را با همسایه‌هایش ترکیب کنید"
+  ],
+  [
+   "Use the lesson’s simple unweighted mean to make message aggregation visible.",
+   "از میانگین سادهٔ بدون وزن درس استفاده کنید تا تجمیع پیام مرئی شود."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Include self",
+   "شامل خود گره"
+  ],
+  [
+   "Neighbor A",
+   "همسایهٔ A"
+  ],
+  [
+   "Neighbor B",
+   "همسایهٔ B"
+  ],
+  [
+   "Service",
+   "سرویس"
+  ],
+  [
+   "Coordinate-wise aggregation",
+   "تجمیع مختصات‌به‌مختصات"
+  ],
+  [
+   "This unweighted mean is a teaching example. The bundled graph model uses",
+   "این میانگین بدون وزن یک مثال آموزشی است. مدل گراف همراه از"
+  ],
+  [
+   "degree-normalized aggregation with self-connections, followed by learned transformations.",
+   "تجمیع نرمال‌شده با درجه و اتصال‌های خودی استفاده می‌کند و سپس تبدیل‌های یادگرفته‌شده."
+  ]
+ ],
+ "images/expanded/foundations/autoencoder.svg": [
+  [
+   "FOUNDATIONS / AUTOENCODER",
+   "مبانی / خودرمزگذار"
+  ],
+  [
+   "Reconstruct through a small bottleneck",
+   "از میان یک تنگنای کوچک بازسازی کنید"
+  ],
+  [
+   "The denoising encoder sees corrupted pixels; the reconstruction target stays clean.",
+   "کدگذار نوفه‌زدا پیکسل‌های خراب را می‌بیند؛ هدف بازسازی پاک می‌ماند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Encode the noisy input",
+   "ورودی نوفه‌ای را رمزگذاری کنید"
+  ],
+  [
+   "Decode a reconstruction",
+   "یک بازسازی رمزگشایی کنید"
+  ],
+  [
+   "64 pixels",
+   "64 پیکسل"
+  ],
+  [
+   "Noisy input",
+   "ورودی نوفه‌ای"
+  ],
+  [
+   "32 values",
+   "32 مقدار"
+  ],
+  [
+   "Encoder",
+   "کدگذار"
+  ],
+  [
+   "8 values",
+   "8 مقدار"
+  ],
+  [
+   "Code",
+   "کد"
+  ],
+  [
+   "Decoder",
+   "کدگشا"
+  ],
+  [
+   "Learned mapping",
+   "نگاشت یادگرفته‌شده"
+  ],
+  [
+   "Reconstruction",
+   "بازسازی"
+  ],
+  [
+   "Clean original",
+   "اصل پاک"
+  ],
+  [
+   "64-pixel target",
+   "هدف 64 پیکسلی"
+  ],
+  [
+   "Reconstruction loss",
+   "زیان بازسازی"
+  ],
+  [
+   "Compare reconstructed and clean pixels",
+   "پیکسل‌های بازسازی‌شده و پاک را مقایسه کنید"
+  ],
+  [
+   "The target is the original image, not the digit label. Both encoder and decoder learn.",
+   "هدف تصویر اصلی است، نه برچسب رقم. هم کدگذار و هم کدگشا یاد می‌گیرند."
+  ]
+ ],
+ "images/expanded/foundations/variational.svg": [
+  [
+   "FOUNDATIONS / VARIATIONAL",
+   "مبانی / متغیر"
+  ],
+  [
+   "Sample a latent value without losing the gradient",
+   "یک مقدار پنهان نمونه بگیرید بدون از دست دادن گرادیان"
+  ],
+  [
+   "The encoder predicts distribution parameters; random noise supplies the sample variation.",
+   "کدگذار پارامترهای توزیع را پیش‌بینی می‌کند؛ نوفهٔ تصادفی تنوع نمونه را تأمین می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "One latent coordinate",
+   "یک مختصات پنهان"
+  ],
+  [
+   "Encoder mean",
+   "میانگین کدگذار"
+  ],
+  [
+   "Encoder standard deviation",
+   "انحراف معیار کدگذار"
+  ],
+  [
+   "Sampled standard-normal noise",
+   "نوفهٔ نرمال استاندارد نمونه‌گیری‌شده"
+  ],
+  [
+   "Decode z to reconstruct the input",
+   "z را برای بازسازی ورودی رمزگشایی کنید"
+  ],
+  [
+   "Training objective: reconstruction term + β × KL(q(z|x) ‖ p(z))",
+   "هدف آموزش: جملهٔ بازسازی + β × KL(q(z|x) ‖ p(z))"
+  ],
+  [
+   "KL: Kullback–Leibler divergence to the prior",
+   "KL: واگرایی کولبک–لیبلر نسبت به پیشین"
+  ]
+ ],
+ "images/expanded/foundations/adversarial.svg": [
+  [
+   "FOUNDATIONS / ADVERSARIAL",
+   "مبانی / تقابلی"
+  ],
+  [
+   "A plausible sample can hide a missing mode",
+   "یک نمونهٔ باورپذیر می‌تواند یک مُد غایب را پنهان کند"
+  ],
+  [
+   "Compare the target’s two groups with a generator that produces only the right-hand group.",
+   "دو گروه هدف را با مولدی مقایسه کنید که فقط گروه سمت راست را تولید می‌کند."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Target: two modes",
+   "هدف: دو مُد"
+  ],
+  [
+   "≈ half",
+   "≈ نیم"
+  ],
+  [
+   "Collapsed generator: one mode",
+   "مولد فروپاشیده: یک مُد"
+  ],
+  [
+   "Missing group",
+   "گروه غایب"
+  ],
+  [
+   "The generator learns through discriminator feedback, but a loss score alone is insufficient.",
+   "مولد از راه بازخورد تمایزدهنده یاد می‌گیرد، اما امتیاز زیان به‌تنهایی کافی نیست."
+  ],
+  [
+   "Inspect distribution coverage and failure cases. These curves are illustrative densities.",
+   "پوشش توزیع و موارد شکست را بررسی کنید. این منحنی‌ها چگالی‌های نمایشی‌اند."
+  ]
+ ],
+ "images/expanded/foundations/ngram.svg": [
+  [
+   "FOUNDATIONS / NGRAM",
+   "مبانی / n-gram"
+  ],
+  [
+   "Predict the next word from counted transitions",
+   "واژهٔ بعدی را از گذارهای شمارش‌شده پیش‌بینی کنید"
+  ],
+  [
+   "The short context is “server”; the training counts are three “starts” and one “stops”.",
+   "زمینهٔ کوتاه «server» است؛ شمارش‌های آموزش سه بار «starts» و یک بار «stops» است."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Context",
+   "زمینه"
+  ],
+  [
+   "4 observed transitions",
+   "4 گذار مشاهده‌شده"
+  ],
+  [
+   "Add one count to every vocabulary option",
+   "به هر گزینهٔ واژگان یک شمارش بیفزایید"
+  ],
+  [
+   "V is the full vocabulary size. An unseen option receives 1 / (4 + V), not zero.",
+   "V اندازهٔ کل واژگان است. یک گزینهٔ دیده‌نشده 1 / (4 + V) می‌گیرد، نه صفر."
+  ]
+ ],
+ "images/expanded/foundations/reinforcement.svg": [
+  [
+   "FOUNDATIONS / REINFORCEMENT",
+   "مبانی / یادگیری تقویتی"
+  ],
+  [
+   "Move an action value toward its target",
+   "یک ارزش-کنش را به‌سوی هدفش ببرید"
+  ],
+  [
+   "The learning rate determines how much of the current error enters one update.",
+   "نرخ یادگیری تعیین می‌کند چه مقدار از خطای جاری وارد یک به‌روزرسانی شود."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Current value",
+   "ارزش کنونی"
+  ],
+  [
+   "Learning rate",
+   "نرخ یادگیری"
+  ],
+  [
+   "Target",
+   "هدف"
+  ],
+  [
+   "Move 20% of the gap: 0.2 × 4 = 0.8",
+   "۲۰٪ از شکاف را حرکت کنید: 0.2 × 4 = 0.8"
+  ],
+  [
+   "Nonterminal target: reward + discounted next-state value.",
+   "هدف غیرپایانی: پاداش + ارزش وضعیت بعدیِ تنزیل‌شده."
+  ],
+  [
+   "At the terminal goal, use the immediate reward only; there is no future-state value.",
+   "در هدف پایانی فقط پاداش فوری را به کار ببرید؛ ارزش وضعیت آینده وجود ندارد."
+  ]
+ ]
+}

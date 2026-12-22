@@ -1,0 +1,1186 @@
+{
+ "images/expanded/foundations/gaussian.svg": [
+  [
+   "FOUNDATIONS / GAUSSIAN",
+   "مبانی / گاوسی"
+  ],
+  [
+   "Predict a mean and an uncertainty interval",
+   "یک میانگین و یک بازهٔ عدم‌قطعیت پیش‌بینی کنید"
+  ],
+  [
+   "At one input, assume a Gaussian predictive mean of 10 and standard deviation of 2.",
+   "در یک ورودی، میانگین پیش‌بینی گاوسی 10 و انحراف معیار 2 را فرض کنید."
+  ],
+  [
+   "Teaching illustration • Use your own lab run for measured results.",
+   "تصویر آموزشی • برای نتایج اندازه‌گیری‌شده از اجرای آزمایشگاه خودتان استفاده کنید."
+  ],
+  [
+   "Mean = 10",
+   "میانگین = 10"
+  ],
+  [
+   "Predictive density (illustration)",
+   "چگالی پیش‌بینی (نمایشی)"
+  ],
+  [
+   "10 ± 1.96 × 2  →  [6.08, 13.92]",
+   "10 ± 1.96 × 2  →  [6.08, 13.92]"
+  ],
+  [
+   "Approximate 95% model interval. Check actual held-out coverage; assumptions can fail.",
+   "بازهٔ تقریبی ۹۵٪ مدل. پوشش واقعی روی دادهٔ کنارگذاشته را بررسی کنید؛ فرض‌ها می‌توانند شکست بخورند."
+  ]
+ ],
+ "images/choose-a-starting-model.svg": [
+  [
+   "Choose the smallest useful starting system",
+   "کوچک‌ترین سامانهٔ شروعِ سودمند را انتخاب کنید"
+  ],
+  [
+   "Follow the task first, then check memory, evaluate and adapt.",
+   "نخست وظیفه را دنبال کنید، سپس حافظه را بررسی کنید، ارزیابی کنید و منطبق کنید."
+  ],
+  [
+   "What output does your task need?",
+   "وظیفهٔ شما به چه خروجی‌ای نیاز دارد؟"
+  ],
+  [
+   "A label or search result",
+   "یک برچسب یا نتیجهٔ جست‌وجو"
+  ],
+  [
+   "Try rules, a small classifier",
+   "قاعده‌ها، یک طبقه‌بند کوچک"
+  ],
+  [
+   "or an encoder.",
+   "یا یک کدگذار را امتحان کنید."
+  ],
+  [
+   "Generated text",
+   "متن تولیدشده"
+  ],
+  [
+   "Start with a dense",
+   "با یک ترنسفورمر چگالِ"
+  ],
+  [
+   "instruction-tuned Transformer.",
+   "تنظیم‌شده با دستور شروع کنید."
+  ],
+  [
+   "An answer about an image",
+   "پاسخی دربارهٔ یک تصویر"
+  ],
+  [
+   "Start with a pretrained",
+   "با یک مدل بینایی-زبانیِ"
+  ],
+  [
+   "vision-language model.",
+   "از پیش آموزش‌دیده شروع کنید."
+  ],
+  [
+   "Does it fit your memory and meet your tests?",
+   "آیا در حافظهٔ شما جا می‌شود و آزمون‌هایتان را برمی‌آورد؟"
+  ],
+  [
+   "Yes",
+   "بله"
+  ],
+  [
+   "No",
+   "خیر"
+  ],
+  [
+   "Keep the simple system.",
+   "سامانهٔ ساده را نگه دارید."
+  ],
+  [
+   "Measure it on fresh examples.",
+   "آن را روی نمونه‌های تازه اندازه بگیرید."
+  ],
+  [
+   "Diagnose the failure first.",
+   "نخست شکست را تشخیص دهید."
+  ],
+  [
+   "Change one thing and evaluate again.",
+   "یک چیز را تغییر دهید و دوباره ارزیابی کنید."
+  ],
+  [
+   "Missing facts → inspect retrieval  •  Memory limit → smaller model or compression",
+   "واقعیت‌های غایب → بازیابی را بررسی کنید  •  محدودیت حافظه → مدل کوچک‌تر یا فشرده‌سازی"
+  ],
+  [
+   "Behavior gap → inspect prompts, examples, and output contract",
+   "شکاف رفتاری → پرامپت‌ها، نمونه‌ها و قرارداد خروجی را بررسی کنید"
+  ]
+ ],
+ "images/inference-and-training.svg": [
+  [
+   "Using a model and teaching a model",
+   "استفاده از مدل و آموزش دادن به مدل"
+  ],
+  [
+   "Inference uses learned weights. Training changes selected weights.",
+   "استنتاج از وزن‌های یادگرفته‌شده استفاده می‌کند. آموزش وزن‌های انتخاب‌شده را تغییر می‌دهد."
+  ],
+  [
+   "INFERENCE  ·  produce an answer",
+   "استنتاج  ·  تولید یک پاسخ"
+  ],
+  [
+   "TRAINING  ·  learn from an example",
+   "آموزش  ·  یادگیری از یک نمونه"
+  ],
+  [
+   "1  Read the prompt",
+   "۱  پرامپت را بخوانید"
+  ],
+  [
+   "2  Convert text into token numbers",
+   "۲  متن را به شماره‌های توکن تبدیل کنید"
+  ],
+  [
+   "3  Use fixed weights to predict scores",
+   "۳  با وزن‌های ثابت امتیازها را پیش‌بینی کنید"
+  ],
+  [
+   "4  Choose and append a token",
+   "۴  یک توکن انتخاب و اضافه کنید"
+  ],
+  [
+   "5  Stop, or repeat from step 3",
+   "۵  توقف کنید، یا از گام ۳ تکرار کنید"
+  ],
+  [
+   "1  Read input and correct target",
+   "۱  ورودی و هدف درست را بخوانید"
+  ],
+  [
+   "2  Predict using the current weights",
+   "۲  با وزن‌های کنونی پیش‌بینی کنید"
+  ],
+  [
+   "3  Measure prediction error with a loss",
+   "۳  خطای پیش‌بینی را با یک زیان اندازه بگیرید"
+  ],
+  [
+   "4  Calculate gradients",
+   "۴  گرادیان‌ها را حساب کنید"
+  ],
+  [
+   "5  Optimizer updates selected weights",
+   "۵  بهینه‌ساز وزن‌های انتخاب‌شده را به‌روزرسانی می‌کند"
+  ],
+  [
+   "What changes?",
+   "چه چیزی تغییر می‌کند؟"
+  ],
+  [
+   "Prompt, activations, cache and output.",
+   "پرامپت، فعال‌سازی‌ها، کَش و خروجی."
+  ],
+  [
+   "The learned weights stay fixed.",
+   "وزن‌های یادگرفته‌شده ثابت می‌مانند."
+  ],
+  [
+   "Selected learned weights.",
+   "وزن‌های یادگرفته‌شدهٔ انتخاب‌شده."
+  ],
+  [
+   "Validate on examples excluded from training.",
+   "روی نمونه‌های حذف‌شده از آموزش اعتبارسنجی کنید."
+  ],
+  [
+   "Retrieval adds relevant notes to the prompt before inference. It does not itself train the model.",
+   "بازیابی پیش از استنتاج یادداشت‌های مرتبط را به پرامپت می‌افزاید. خودش مدل را آموزش نمی‌دهد."
+  ],
+  [
+   "Low-rank adaptation trains small added matrices while keeping most original weights frozen.",
+   "انطباق کم‌رتبه ماتریس‌های کوچک افزوده را آموزش می‌دهد در حالی که بیشتر وزن‌های اصلی منجمد می‌مانند."
+  ]
+ ],
+ "images/expanded/language-within-ml.svg": [
+  [
+   "Language models belong to machine learning",
+   "مدل‌های زبانی به یادگیری ماشین تعلق دارند"
+  ],
+  [
+   "One task, several ways to learn. A language model is not necessarily a neural network.",
+   "یک وظیفه، چند راه یادگیری. یک مدل زبانی لزوماً شبکهٔ عصبی نیست."
+  ],
+  [
+   "MACHINE LEARNING",
+   "یادگیری ماشین"
+  ],
+  [
+   "Learn from examples; evaluate on new inputs.",
+   "از نمونه‌ها یاد بگیرید؛ روی ورودی‌های تازه ارزیابی کنید."
+  ],
+  [
+   "Count-based models",
+   "مدل‌های شمارشی"
+  ],
+  [
+   "Estimate probabilities from token counts.",
+   "احتمال‌ها را از شمارش توکن‌ها تخمین بزنید."
+  ],
+  [
+   "An n-gram uses a short context window.",
+   "یک n-gram از پنجرهٔ زمینهٔ کوتاه استفاده می‌کند."
+  ],
+  [
+   "Operations-note completion",
+   "تکمیل یادداشت عملیاتی"
+  ],
+  [
+   "“server” → probabilities for the next word",
+   "«server» → احتمال‌هایی برای واژهٔ بعدی"
+  ],
+  [
+   "Learns from data; no neural layers required.",
+   "از داده یاد می‌گیرد؛ به لایه‌های عصبی نیازی نیست."
+  ],
+  [
+   "Neural language models",
+   "مدل‌های زبانی عصبی"
+  ],
+  [
+   "Learn numerical weights and representations.",
+   "وزن‌ها و بازنمایی‌های عددی را یاد می‌گیرند."
+  ],
+  [
+   "Feed-forward, recurrent, attention, and more.",
+   "پیش‌خور، بازگشتی، توجه و بیشتر."
+  ],
+  [
+   "DEEP LANGUAGE MODELS",
+   "مدل‌های زبانی عمیق"
+  ],
+  [
+   "Use deep learning: multiple learned layers.",
+   "از یادگیری عمیق استفاده کنید: چند لایهٔ یادگرفته‌شده."
+  ],
+  [
+   "Example: Transformer language models.",
+   "مثال: مدل‌های زبانی ترنسفورمر."
+  ],
+  [
+   "The wider field also includes:",
+   "حوزهٔ گسترده‌تر همچنین شامل این‌هاست:"
+  ],
+  [
+   "Trees, regression, clustering, image classifiers, and many other learned models.",
+   "درخت‌ها، رگرسیون، خوشه‌بندی، طبقه‌بندهای تصویر و بسیاری مدل‌های یادگرفته‌شدهٔ دیگر."
+  ],
+  [
+   "Read model labels as different dimensions",
+   "برچسب‌های مدل را بُعدهای متفاوت بخوانید"
+  ],
+  [
+   "Language modeling = task  •  Transformer = architecture  •  Quantization = representation",
+   "مدل‌سازی زبان = وظیفه  •  ترنسفورمر = معماری  •  کوانتیزه‌سازی = بازنمایی"
+  ]
+ ],
+ "images/expanded/learning-map.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Four questions describe one model",
+   "چهار پرسش یک مدل را توصیف می‌کنند"
+  ],
+  [
+   "Use independent dimensions. A learning method is not the same thing as an architecture.",
+   "از بُعدهای مستقل استفاده کنید. روش یادگیری با معماری یکی نیست."
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "What computes?",
+   "چه چیزی محاسبه می‌کند؟"
+  ],
+  [
+   "The mathematical mechanism",
+   "سازوکار ریاضی"
+  ],
+  [
+   "Linear weights · decision trees",
+   "وزن‌های خطی · درخت‌های تصمیم"
+  ],
+  [
+   "Convolution · attention · recurrence",
+   "کانولوشن · توجه · بازگشت"
+  ],
+  [
+   "Example: a small convolutional network",
+   "مثال: یک شبکهٔ کانولوشنی کوچک"
+  ],
+  [
+   "shares filters across image locations.",
+   "فیلترها را میان موقعیت‌های تصویر به اشتراک می‌گذارد."
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "What teaches?",
+   "چه چیزی آموزش می‌دهد؟"
+  ],
+  [
+   "The source of the learning signal",
+   "منبع سیگنال یادگیری"
+  ],
+  [
+   "Labeled examples · data-derived targets",
+   "نمونه‌های برچسب‌خورده · هدف‌های برگرفته از داده"
+  ],
+  [
+   "Unlabeled structure · action rewards",
+   "ساختار بی‌برچسب · پاداش‌های کنش"
+  ],
+  [
+   "Example: known digit labels provide",
+   "مثال: برچسب‌های معلوم رقم"
+  ],
+  [
+   "supervised feedback during training.",
+   "بازخورد با ناظر در آموزش فراهم می‌کنند."
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "What is the job?",
+   "کار چیست؟"
+  ],
+  [
+   "The prediction or decision required",
+   "پیش‌بینی یا تصمیم لازم"
+  ],
+  [
+   "Classification · regression · retrieval",
+   "طبقه‌بندی · رگرسیون · بازیابی"
+  ],
+  [
+   "Generation · clustering · control",
+   "تولید · خوشه‌بندی · کنترل"
+  ],
+  [
+   "Example: assign one of ten digit labels",
+   "مثال: تخصیص یکی از ده برچسب رقم"
+  ],
+  [
+   "to a handwritten image.",
+   "به یک تصویر دست‌نویس."
+  ],
+  [
+   "04",
+   "۰۴"
+  ],
+  [
+   "How does it run?",
+   "چگونه اجرا می‌شود؟"
+  ],
+  [
+   "The resource and adaptation choices",
+   "انتخاب‌های منابع و انطباق"
+  ],
+  [
+   "Full training · adapters · distillation",
+   "آموزش کامل · آداپتورها · تقطیر"
+  ],
+  [
+   "Quantization · local or rented compute",
+   "کوانتیزه‌سازی · محاسبهٔ محلی یا اجاره‌ای"
+  ],
+  [
+   "Example: train with full-precision numbers",
+   "مثال: آموزش با اعداد دقت-کامل"
+  ],
+  [
+   "and run locally on a central processor.",
+   "و اجرای محلی روی پردازندهٔ مرکزی."
+  ],
+  [
+   "ONE MODEL CAN HAVE ALL FOUR LABELS",
+   "یک مدل می‌تواند هر چهار برچسب را داشته باشد"
+  ],
+  [
+   "Convolutional network + supervised learning + digit classification + local execution",
+   "شبکهٔ کانولوشنی + یادگیری با ناظر + طبقه‌بندی رقم + اجرای محلی"
+  ],
+  [
+   "These are useful organizing questions, not an exhaustive or mutually exclusive taxonomy.",
+   "این‌ها پرسش‌های سازمان‌دهندهٔ سودمندند، نه یک رده‌بندی جامع یا ناسازگار."
+  ]
+ ],
+ "images/expanded/model-mechanisms.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Four ways to turn inputs into predictions",
+   "چهار راه برای تبدیل ورودی‌ها به پیش‌بینی"
+  ],
+  [
+   "A numerical example makes each mechanism visible. Real training learns the useful choices.",
+   "یک مثال عددی هر سازوکار را مرئی می‌کند. آموزش واقعی انتخاب‌های سودمند را یاد می‌گیرد."
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "Weighted sum",
+   "جمع وزن‌دار"
+  ],
+  [
+   "Linear regression combines feature contributions.",
+   "رگرسیون خطی سهم ویژگی‌ها را ترکیب می‌کند."
+  ],
+  [
+   "feature 1",
+   "ویژگی ۱"
+  ],
+  [
+   "feature 2",
+   "ویژگی ۲"
+  ],
+  [
+   "intercept",
+   "عرض از مبدأ"
+  ],
+  [
+   "Learning adjusts the weights to reduce error.",
+   "یادگیری وزن‌ها را برای کاهش خطا تنظیم می‌کند."
+  ],
+  [
+   "The interpretation depends on feature units.",
+   "تفسیر به واحدهای ویژگی بستگی دارد."
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "Branching questions",
+   "پرسش‌های شاخه‌ای"
+  ],
+  [
+   "Decision trees learn feature thresholds.",
+   "درخت‌های تصمیم آستانه‌های ویژگی را یاد می‌گیرند."
+  ],
+  [
+   "No",
+   "خیر"
+  ],
+  [
+   "Yes",
+   "بله"
+  ],
+  [
+   "Routine",
+   "روتین"
+  ],
+  [
+   "Escalate",
+   "ارجاع"
+  ],
+  [
+   "For latency = 220 and errors = 4,",
+   "برای تأخیر = 220 و خطاها = 4،"
+  ],
+  [
+   "follow yes → yes → Escalate.",
+   "بله → بله → ارجاع را دنبال کنید."
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "Nearest-neighbor vote",
+   "رأی نزدیک‌ترین همسایه"
+  ],
+  [
+   "Nearby examples vote on a label.",
+   "نمونه‌های نزدیک دربارهٔ برچسب رأی می‌دهند."
+  ],
+  [
+   "7 neighbors: 4 label A, 3 label B",
+   "7 همسایه: 4 برچسب A، 3 برچسب B"
+  ],
+  [
+   "Majority prediction: A",
+   "پیش‌بینی اکثریت: A"
+  ],
+  [
+   "Vote fraction: 4 ÷ 7 ≈ 0.57",
+   "کسر رأی: 4 ÷ 7 ≈ 0.57"
+  ],
+  [
+   "A vote fraction is not automatically",
+   "کسر رأی به‌طور خودکار"
+  ],
+  [
+   "a calibrated probability.",
+   "یک احتمال کالیبره‌شده نیست."
+  ],
+  [
+   "04",
+   "۰۴"
+  ],
+  [
+   "Kernel similarity",
+   "شباهت هسته‌ای"
+  ],
+  [
+   "A kernel measures similarity implicitly.",
+   "یک هسته شباهت را به‌طور ضمنی می‌سنجد."
+  ],
+  [
+   "Radial basis similarity = exp(−γ × distance²)",
+   "شباهت پایهٔ شعاعی = exp(−γ × فاصله²)"
+  ],
+  [
+   "Take γ = 0.5 and reference point (1, 0).",
+   "γ = 0.5 و نقطهٔ مرجع (1, 0) را بگیرید."
+  ],
+  [
+   "Point (1, 1): distance² = 1 → similarity 0.607",
+   "نقطهٔ (1, 1): فاصله² = 1 → شباهت 0.607"
+  ],
+  [
+   "Point (3, 0): distance² = 4 → similarity 0.135",
+   "نقطهٔ (3, 0): فاصله² = 4 → شباهت 0.135"
+  ],
+  [
+   "A classifier combines similarities to reference",
+   "یک طبقه‌بند شباهت‌ها را به نقطه‌های مرجع ترکیب"
+  ],
+  [
+   "points; the resulting boundary can be curved.",
+   "می‌کند؛ مرز حاصل می‌تواند منحنی باشد."
+  ],
+  [
+   "The formulas illustrate mechanisms. A realistic model needs representative data and independent evaluation.",
+   "فرمول‌ها سازوکارها را نشان می‌دهند. یک مدل واقع‌گرا به دادهٔ نماینده و ارزیابی مستقل نیاز دارد."
+  ],
+  [
+   "Latency &gt; 200?",
+   "تأخیر &gt; 200؟"
+  ],
+  [
+   "Errors &gt; 3?",
+   "خطاها &gt; 3؟"
+  ]
+ ],
+ "images/expanded/neural-shapes.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Follow the shapes through a network",
+   "شکل‌ها را در یک شبکه دنبال کنید"
+  ],
+  [
+   "Dimensions tell you what each layer consumes and produces. The batch dimension is omitted.",
+   "ابعاد می‌گویند هر لایه چه چیزی مصرف و چه چیزی تولید می‌کند. بُعد دسته حذف شده است."
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "Dense network",
+   "شبکهٔ چگال"
+  ],
+  [
+   "An eight-by-eight image becomes a vector with 64 numbers.",
+   "یک تصویر هشت در هشت به برداری با 64 عدد تبدیل می‌شود."
+  ],
+  [
+   "Input vector",
+   "بردار ورودی"
+  ],
+  [
+   "64 values",
+   "64 مقدار"
+  ],
+  [
+   "Hidden layer",
+   "لایهٔ پنهان"
+  ],
+  [
+   "32 activations",
+   "32 فعال‌سازی"
+  ],
+  [
+   "Output layer",
+   "لایهٔ خروجی"
+  ],
+  [
+   "10 class scores",
+   "10 امتیاز کلاس"
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "Convolutional network",
+   "شبکهٔ کانولوشنی"
+  ],
+  [
+   "Each shape is channels × height × width. Convolutions use a three-by-three filter with padding one.",
+   "هر شکل کانال × ارتفاع × عرض است. کانولوشن‌ها از فیلتر سه در سه با پرکردن یک استفاده می‌کنند."
+  ],
+  [
+   "Input",
+   "ورودی"
+  ],
+  [
+   "Convolution",
+   "کانولوشن"
+  ],
+  [
+   "Two-by-two pooling",
+   "تجمیع دو در دو"
+  ],
+  [
+   "Flatten",
+   "تخت‌کردن"
+  ],
+  [
+   "256 values",
+   "256 مقدار"
+  ],
+  [
+   "Flattening preserves the count: 16 × 4 × 4 = 256. The output scores are converted to probabilities if needed.",
+   "تخت‌کردن تعداد را حفظ می‌کند: 16 × 4 × 4 = 256. امتیازهای خروجی در صورت نیاز به احتمال تبدیل می‌شوند."
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "Graph network",
+   "شبکهٔ گرافی"
+  ],
+  [
+   "Objects become nodes; known relationships become edges. Neighbor information is aggregated.",
+   "اشیاء گره می‌شوند؛ رابطه‌های معلوم یال می‌شوند. اطلاعات همسایگی تجمیع می‌شود."
+  ],
+  [
+   "Node features",
+   "ویژگی‌های گره"
+  ],
+  [
+   "N nodes × F features",
+   "N گره × F ویژگی"
+  ],
+  [
+   "+ graph connections",
+   "+ اتصال‌های گراف"
+  ],
+  [
+   "Aggregate neighbors",
+   "تجمیع همسایه‌ها"
+  ],
+  [
+   "then transform",
+   "سپس تبدیل"
+  ],
+  [
+   "N nodes × H features",
+   "N گره × H ویژگی"
+  ],
+  [
+   "Predict for each node",
+   "پیش‌بینی برای هر گره"
+  ],
+  [
+   "N nodes × C scores",
+   "N گره × C امتیاز"
+  ],
+  [
+   "C possible classes",
+   "C کلاس ممکن"
+  ],
+  [
+   "N = number of nodes; F = input features; H = hidden features; C = classes. These are symbols, not acronyms.",
+   "N = تعداد گره؛ F = ویژگی‌های ورودی؛ H = ویژگی‌های پنهان؛ C = کلاس‌ها. این‌ها نمادند، نه سرنام."
+  ],
+  [
+   "Architecture is the computational structure. The learning signal and evaluation task are separate choices.",
+   "معماری ساختار محاسباتی است. سیگنال یادگیری و وظیفهٔ ارزیابی انتخاب‌های جداگانه‌اند."
+  ]
+ ],
+ "images/expanded/split-leakage.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Keep learning separate from measuring",
+   "یادگیری را از اندازه‌گیری جدا نگه دارید"
+  ],
+  [
+   "Split first. Fit preprocessing on training examples only. Preserve the final test.",
+   "نخست تقسیم کنید. پیش‌پردازش را فقط روی نمونه‌های آموزش برازش کنید. آزمون نهایی را حفظ کنید."
+  ],
+  [
+   "Available examples",
+   "نمونه‌های در دسترس"
+  ],
+  [
+   "Group or time boundaries respected",
+   "مرزهای گروه یا زمان محترم شمرده شده"
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "TRAIN",
+   "آموزش"
+  ],
+  [
+   "Fit scaling, vocabulary, imputation",
+   "مقیاس‌بندی، واژگان، جای‌گذاری مقدار غایب"
+  ],
+  [
+   "and model parameters here.",
+   "و پارامترهای مدل را اینجا برازش کنید."
+  ],
+  [
+   "Fit → learned state",
+   "برازش → حالت یادگرفته‌شده"
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "VALIDATION",
+   "اعتبارسنجی"
+  ],
+  [
+   "Choose features, settings, thresholds",
+   "ویژگی‌ها، تنظیم‌ها، آستانه‌ها"
+  ],
+  [
+   "and stopping rules here.",
+   "و قواعد توقف را اینجا انتخاب کنید."
+  ],
+  [
+   "Compare → choose",
+   "مقایسه → انتخاب"
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "FINAL TEST",
+   "آزمون نهایی"
+  ],
+  [
+   "Estimate performance only after",
+   "عملکرد را فقط پس از"
+  ],
+  [
+   "the complete recipe is frozen.",
+   "قفل‌شدن دستور کامل تخمین بزنید."
+  ],
+  [
+   "Measure → report",
+   "اندازه‌گیری → گزارش"
+  ],
+  [
+   "Learned scaler + model",
+   "مقیاس‌ساز یادگرفته‌شده + مدل"
+  ],
+  [
+   "from training data",
+   "از دادهٔ آموزش"
+  ],
+  [
+   "Apply the same learned scaler",
+   "همان مقیاس‌ساز یادگرفته‌شده را اعمال کنید"
+  ],
+  [
+   "without fitting it again",
+   "بدون برازش دوباره"
+  ],
+  [
+   "Apply the frozen pipeline",
+   "خط لولهٔ قفل‌شده را اعمال کنید"
+  ],
+  [
+   "without fitting it again",
+   "بدون برازش دوباره"
+  ],
+  [
+   "A small leak can make a large claim look convincing.",
+   "یک نشت کوچک می‌تواند ادعایی بزرگ را متقاعدکننده جلوه دهد."
+  ],
+  [
+   "Leaky recipe: scale every row → split → evaluate. The test distribution influenced scaling.",
+   "دستور نشت‌دار: مقیاس‌بندی همهٔ سطرها → تقسیم → ارزیابی. توزیع آزمون بر مقیاس‌بندی اثر گذاشت."
+  ],
+  [
+   "Better recipe: split → fit the scaler on training rows → transform each partition.",
+   "دستور بهتر: تقسیم → برازش مقیاس‌ساز روی سطرهای آموزش → تبدیل هر بخش."
+  ],
+  [
+   "For repeated customers or machines, keep each entity in one partition; for forecasts, split by time.",
+   "برای مشتریان یا ماشین‌های تکرارشونده، هر موجودیت را در یک بخش نگه دارید؛ برای پیش‌بینی‌ها بر پایهٔ زمان تقسیم کنید."
+  ],
+  [
+   "Repeated validation can overfit choices too. Keep the final test separate from development decisions.",
+   "اعتبارسنجی مکرر می‌تواند انتخاب‌ها را هم بیش‌برازش کند. آزمون نهایی را از تصمیم‌های توسعه جدا نگه دارید."
+  ]
+ ],
+ "images/expanded/evaluation-guide.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Match the measurement to the task",
+   "سنجه را با وظیفه هم‌خوان کنید"
+  ],
+  [
+   "Always identify the dataset, split, baseline, sample count, and limitations alongside a score.",
+   "همیشه در کنار امتیاز، مجموعه‌داده، تقسیم، خط پایه، تعداد نمونه و محدودیت‌ها را مشخص کنید."
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "Classification",
+   "طبقه‌بندی"
+  ],
+  [
+   "A confusion matrix shows the kinds of errors.",
+   "ماتریس درهم‌ریختگی انواع خطاها را نشان می‌دهد."
+  ],
+  [
+   "Predicted +",
+   "پیش‌بینی +"
+  ],
+  [
+   "Predicted −",
+   "پیش‌بینی −"
+  ],
+  [
+   "Actual +",
+   "واقعی +"
+  ],
+  [
+   "Actual −",
+   "واقعی −"
+  ],
+  [
+   "Accuracy = (30 + 55) ÷ 100 = 85%",
+   "دقت = (30 + 55) ÷ 100 = 85%"
+  ],
+  [
+   "Precision = 30 ÷ (30 + 5) ≈ 85.7%",
+   "دقتِ مثبت = 30 ÷ (30 + 5) ≈ 85.7%"
+  ],
+  [
+   "Recall = 30 ÷ (30 + 10) = 75%",
+   "بازخوانی = 30 ÷ (30 + 10) = 75%"
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "Regression",
+   "رگرسیون"
+  ],
+  [
+   "Keep the meaning and units of the error.",
+   "معنا و واحدهای خطا را نگه دارید."
+  ],
+  [
+   "Actual:       10, 20, 30",
+   "واقعی:       10, 20, 30"
+  ],
+  [
+   "Predicted:   12, 19, 33",
+   "پیش‌بینی:   12, 19, 33"
+  ],
+  [
+   "Errors:         2, −1, 3",
+   "خطاها:         2, −1, 3"
+  ],
+  [
+   "Mean absolute error = (2 + 1 + 3) ÷ 3 = 2",
+   "میانگین خطای مطلق = (2 + 1 + 3) ÷ 3 = 2"
+  ],
+  [
+   "Root mean squared error",
+   "ریشهٔ میانگین خطای مربعی"
+  ],
+  [
+   "= √((4 + 1 + 9) ÷ 3) ≈ 2.16",
+   "= √((4 + 1 + 9) ÷ 3) ≈ 2.16"
+  ],
+  [
+   "Larger errors receive more emphasis",
+   "خطاهای بزرگ‌تر در حالت مربعی"
+  ],
+  [
+   "when squared. Compare a simple baseline.",
+   "تأکید بیشتری می‌گیرند. با یک خط پایهٔ ساده مقایسه کنید."
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "Clustering",
+   "خوشه‌بندی"
+  ],
+  [
+   "Separation is not the same as meaning.",
+   "جدایی با معنا یکی نیست."
+  ],
+  [
+   "Silhouette compares within-cluster distance",
+   "سیلوئت فاصلهٔ درون-خوشه را با فاصله"
+  ],
+  [
+   "with distance to another cluster.",
+   "تا خوشه‌ای دیگر مقایسه می‌کند."
+  ],
+  [
+   "Silhouette = (b − a) ÷ max(a, b)",
+   "سیلوئت = (b − a) ÷ max(a, b)"
+  ],
+  [
+   "a: average distance within the assigned cluster",
+   "a: میانگین فاصله در خوشهٔ تخصیص‌یافته"
+  ],
+  [
+   "b: smallest average distance to another cluster",
+   "b: کوچک‌ترین میانگین فاصله تا خوشه‌ای دیگر"
+  ],
+  [
+   "A higher value does not prove useful categories.",
+   "مقدار بالاتر دسته‌های سودمند را ثابت نمی‌کند."
+  ],
+  [
+   "04",
+   "۰۴"
+  ],
+  [
+   "Generation",
+   "تولید"
+  ],
+  [
+   "Inspect quality, diversity, and held-out behavior.",
+   "کیفیت، تنوع و رفتار کنارگذاشته را بررسی کنید."
+  ],
+  [
+   "A model can produce one good-looking example",
+   "یک مدل می‌تواند یک نمونهٔ خوش‌نما تولید کند"
+  ],
+  [
+   "and repeat it, missing most of the data.",
+   "و آن را تکرار کند و بیشتر داده را از دست بدهد."
+  ],
+  [
+   "Quality + coverage + independent checks",
+   "کیفیت + پوشش + بررسی‌های مستقل"
+  ],
+  [
+   "Check reconstructions or generated samples.",
+   "بازسازی‌ها یا نمونه‌های تولیدشده را بررسی کنید."
+  ],
+  [
+   "Compare against held-out data and a baseline.",
+   "با دادهٔ کنارگذاشته و یک خط پایه مقایسه کنید."
+  ],
+  [
+   "Training loss alone is not a quality certificate.",
+   "زیان آموزش به‌تنهایی گواه کیفیت نیست."
+  ],
+  [
+   "The numerical examples are illustrative. Report real results from your own run, including failures.",
+   "مثال‌های عددی نمایشی‌اند. نتایج واقعی اجرای خودتان را، شامل شکست‌ها، گزارش کنید."
+  ]
+ ],
+ "images/expanded/generative-comparison.svg": [
+  [
+   "MACHINE LEARNING SUPER LAB",
+   "MACHINE LEARNING SUPER LAB"
+  ],
+  [
+   "Three ways to learn a generative structure",
+   "سه راه برای یادگیری یک ساختار مولد"
+  ],
+  [
+   "These objectives teach different behaviors. A low training loss does not guarantee useful generated samples.",
+   "این اهداف رفتارهای متفاوتی را آموزش می‌دهند. زیان آموزش پایین نمونه‌های تولیدشدهٔ سودمند را تضمین نمی‌کند."
+  ],
+  [
+   "01",
+   "۰۱"
+  ],
+  [
+   "Autoencoder",
+   "خودرمزگذار"
+  ],
+  [
+   "Learning signal: reconstruct the input after passing through a bottleneck.",
+   "سیگنال یادگیری: بازسازی ورودی پس از گذر از یک تنگنا."
+  ],
+  [
+   "Input image",
+   "تصویر ورودی"
+  ],
+  [
+   "Encoder",
+   "کدگذار"
+  ],
+  [
+   "compress",
+   "فشرده‌سازی"
+  ],
+  [
+   "Latent vector",
+   "بردار پنهان"
+  ],
+  [
+   "Decoder",
+   "کدگشا"
+  ],
+  [
+   "reconstruction of x",
+   "بازسازی x"
+  ],
+  [
+   "Compare reconstruction with the original image. A basic autoencoder does not define a reliable sampling prior.",
+   "بازسازی را با تصویر اصلی مقایسه کنید. یک خودرمزگذار پایه پیشین نمونه‌گیری قابل اتکا تعریف نمی‌کند."
+  ],
+  [
+   "02",
+   "۰۲"
+  ],
+  [
+   "Variational autoencoder",
+   "خودرمزگذار متغیر"
+  ],
+  [
+   "Learning signal: reconstruction plus a penalty that shapes the latent distribution.",
+   "سیگنال یادگیری: بازسازی به‌علاوهٔ جریمه‌ای که توزیع پنهان را شکل می‌دهد."
+  ],
+  [
+   "Encoder predicts",
+   "کدگذار پیش‌بینی می‌کند"
+  ],
+  [
+   "mean and log variance",
+   "میانگین و لگاریتم واریانس"
+  ],
+  [
+   "Sample latent",
+   "نمونه‌گیری بردار"
+  ],
+  [
+   "vector z",
+   "پنهان z"
+  ],
+  [
+   "Decoder predicts",
+   "کدگشا پیش‌بینی می‌کند"
+  ],
+  [
+   "reconstruction",
+   "بازسازی"
+  ],
+  [
+   "Sampling rule: z = mean + exp(0.5 × log variance) × standard-normal noise",
+   "قاعدهٔ نمونه‌گیری: z = میانگین + exp(0.5 × لگاریتم واریانس) × نوفهٔ نرمال استاندارد"
+  ],
+  [
+   "The distribution penalty encourages a structured latent space; it is balanced against reconstruction.",
+   "جریمهٔ توزیع فضای پنهان ساختاریافته را تشویق می‌کند؛ در برابر بازسازی متوازن می‌شود."
+  ],
+  [
+   "The relative weighting affects both reconstructions and samples. Inspect both, not only the loss.",
+   "وزن نسبی هم بازسازی‌ها و هم نمونه‌ها را تحت تأثیر می‌گذارد. هر دو را بررسی کنید، نه فقط زیان را."
+  ],
+  [
+   "03",
+   "۰۳"
+  ],
+  [
+   "Generative adversarial network",
+   "شبکهٔ تقابلی مولد"
+  ],
+  [
+   "Learning signal: competition between a generator and a discriminator.",
+   "سیگنال یادگیری: رقابت میان مولد و تمایزدهنده."
+  ],
+  [
+   "Random noise",
+   "نوفهٔ تصادفی"
+  ],
+  [
+   "Generator",
+   "مولد"
+  ],
+  [
+   "Generated data",
+   "دادهٔ تولیدشده"
+  ],
+  [
+   "Discriminator",
+   "تمایزدهنده"
+  ],
+  [
+   "real or generated?",
+   "واقعی یا تولیدشده؟"
+  ],
+  [
+   "Real examples",
+   "نمونه‌های واقعی"
+  ],
+  [
+   "Update the discriminator to separate the two sources.",
+   "تمایزدهنده را برای جداسازی دو منبع به‌روزرسانی کنید."
+  ],
+  [
+   "Update the generator to improve its generated examples.",
+   "مولد را برای بهترکردن نمونه‌های تولیدشده‌اش به‌روزرسانی کنید."
+  ],
+  [
+   "Watch for mode collapse: plausible samples may still lack diversity.",
+   "مراقب فروپاشی مُد باشید: نمونه‌های باورپذیر می‌توانند همچنان تنوع نداشته باشند."
+  ],
+  [
+   "This compares objectives, not mutually exclusive layer types. All three can use dense or convolutional layers.",
+   "این مقایسهٔ اهداف است، نه انواع لایهٔ ناسازگار. هر سه می‌توانند از لایه‌های چگال یا کانولوشنی استفاده کنند."
+  ]
+ ]
+}
