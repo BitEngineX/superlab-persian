@@ -7,6 +7,10 @@
 است. تمام محتوای آموزشی، درس‌ها، آزمایشگاه‌های پایتون، نمودارها و رسانه‌ها
 **کار نویسندهٔ اصلی** است و اعتبار آن‌ها کامل به ایشان تعلق دارد.
 
+**وضعیت اجازه:** درخواست رسمی اجازه در
+[ایشوی ۱ مخزن اصلی](https://github.com/zelicerica/machine-learning-super-lab/issues/1)
+ثبت شده و در انتظار پاسخ است؛ تا آن زمان این مخزن با ذکر کامل منبع و تعهد حذف فعال می‌ماند.
+
 * نویسندهٔ اصلی: **zelicerica** — <https://github.com/zelicerica/machine-learning-super-lab>
 * عنوان اصلی: *Machine Learning Super Lab — Understand it. Run it. Prove it.*
 * متن اصلی انگلیسی پروژه، دست‌نخورده در همین مخزن نگه داشته شده است:
@@ -45,6 +49,19 @@
 | **Mermaid** | MIT | `public/vendor/mermaid.min.js` |
 | ویدیوی پس‌زمینه و پوستر | بخشی از پروژهٔ اصلی | `public/media/` |
 | کتابخانه‌های پایتون (scikit-learn، PyTorch، …) | مجوز خودشان | `lab/requirements*.txt` |
+
+## ۵٫۵) پیگیری رسمی درخواست اجازه
+
+درخواست اجازه به‌صورت **رسمی و عمومی** در مخزن اصلی ثبت شد و منتظر پاسخ نویسنده است:
+
+* ایشو: <https://github.com/zelicerica/machine-learning-super-lab/issues/1>
+* عنوان: *Permission request: unofficial Persian translation of this course*
+* تاریخ ثبت: دسامبر ۲۰۲۶
+
+متن درخواست شامل سه بخش است: تأیید دست‌نخورده‌بودن کد و متن اصلی، پرسش دربارهٔ
+شیوهٔ مجوزدهی، و تعهد حذف/خصوصی‌سازی در ۷۲ ساعت در صورت مخالفت.
+
+**راه تماس نگه‌دارندهٔ این ترجمه:** <bitengine305@gmail.com>
 
 ## ۵) آنچه تغییر نکرده
 
