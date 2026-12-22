@@ -76,4 +76,4 @@ The equivalent **Command Prompt** commands:
 .venv\Scripts\python.exe server.py
 ```
 
-No PowerShell activation script or execution-policy change is needed. See [WINDOWS-SETUP.md](../../WINDOWS-SETUP.md) for upgrades and custom environments.
+No PowerShell activation script or execution-policy change is needed. See [WINDOWS-SETUP.md](../upstream-archive/WINDOWS-SETUP.md) for upgrades and custom environments.

@@ -14,7 +14,7 @@
 * نویسندهٔ اصلی: **zelicerica** — <https://github.com/zelicerica/machine-learning-super-lab>
 * عنوان اصلی: *Machine Learning Super Lab — Understand it. Run it. Prove it.*
 * متن اصلی انگلیسی پروژه، دست‌نخورده در همین مخزن نگه داشته شده است:
-  `content/course.en.json` و `README.upstream.en.md`
+  `content/course.en.json` و `docs/upstream-archive/README.upstream.en.md`
 
 ## ۲) وضعیت مجوز پروژهٔ اصلی
 

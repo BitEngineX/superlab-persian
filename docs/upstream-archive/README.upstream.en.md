@@ -2,12 +2,12 @@
 > This file preserves the **original English README** of the upstream project
 > [`zelicerica/machine-learning-super-lab`](https://github.com/zelicerica/machine-learning-super-lab)
 > so authorship and unchanged content stay visible. The primary README of this
-> repository is the Persian one: [`README.md`](README.md), and every user-facing document in this
+> repository is the Persian one: [`README.md`](../../README.md), and every user-facing document in this
 > repository is written in Persian on purpose.
-> All upstream copyright belongs to the original author; see [`NOTICE.md`](NOTICE.md).
+> All upstream copyright belongs to the original author; see [`NOTICE.md`](../../NOTICE.md).
 >
 > این فایل، **README اصلی انگلیسی** پروژهٔ بالادست را دست‌نخورده نگه می‌دارد تا نویسندگی و
-> محتوای بدون تغییر روشن بماند. راهنمای اصلی این مخزن، نسخهٔ فارسی [`README.md`](README.md) است.
+> محتوای بدون تغییر روشن بماند. راهنمای اصلی این مخزن، نسخهٔ فارسی [`README.md`](../../README.md) است.
 
 # Machine Learning Super Lab
 
@@ -23,7 +23,7 @@ New: **The Transformer turning point** (Lesson 59), with a local 3D architecture
 
 The course contains **59 lessons**, **17 reference chapters**, **69 Mermaid diagram instances**, and illustrated model-family guides. Start with a tiny model, learn how training works, build models from scratch, compare pretrained approaches, and test complete retrieval and synthetic-data pipelines.
 
-**Content-reviewed release `2026.11-midnight.4`:** all 58 lessons have matched references at the end, the 18 Foundations implementations have individual worked-example illustrations, and shared workflow material has been consolidated. Read the [lesson-by-lesson audit](CONTENT-AUDIT.md) and [annotated references](course/Annotated-Lesson-References.md).
+**Content-reviewed release `2026.11-midnight.4`:** all 58 lessons have matched references at the end, the 18 Foundations implementations have individual worked-example illustrations, and shared workflow material has been consolidated. Read the [lesson-by-lesson audit](CONTENT-AUDIT.md) and [annotated references](../../course/Annotated-Lesson-References.md).
 
 **Midnight Motion release:** the connected glass blocks move behind the lab as a locally bundled, silent MP4 at original brightness. Use **Dim video** for the previous reading treatment and **Original video** to switch back. **Pause motion** controls playback independently; both preferences persist, and reduced-motion settings are respected. The navy workspace also includes coding colors, a light-theme option, searchable learning tracks, readable lesson outlines, code highlighting, expandable diagrams, controlled teaching animations, and a searchable research timeline. Click the lesson-count badge to see the exact release and folder serving your browser.
 
@@ -33,9 +33,9 @@ The course contains **59 lessons**, **17 reference chapters**, **69 Mermaid diag
 
 > **New to the concepts? Start with [Tiny AI — AI for Curious Minds](https://from-number-boxes-to-tiny-ai.ericazelic.chatgpt.site).** This illustrated introduction is the prerequisite learning path before the more technical engineering exercises here. Return when you are comfortable discussing inputs, predictions, weights, and learning from errors; the Super Lab explains the implementation details as you go.
 
-[Windows setup](#windows--powershell-or-command-prompt) · [macOS/Linux scope](#macos-and-linux) · [First experiment](#run-your-first-experiment) · [Learning paths](#what-you-will-build) · [Project wiki](https://github.com/zelicerica/machine-learning-super-lab/wiki) · [Bundled wiki](docs/wiki/Home.md)
+[Windows setup](#windows--powershell-or-command-prompt) · [macOS/Linux scope](#macos-and-linux) · [First experiment](#run-your-first-experiment) · [Learning paths](#what-you-will-build) · [Project wiki](https://github.com/zelicerica/machine-learning-super-lab/wiki) · [Bundled wiki](../wiki/Home.md)
 
-![Language models within machine learning](course/images/expanded/language-within-ml.png)
+![Language models within machine learning](../../course/images/expanded/language-within-ml.png)
 
 ## What you will build
 
@@ -71,7 +71,7 @@ The Python backend is required. Opening `public/index.html` directly or enabling
 
 A dedicated virtual machine (VM) separates package installation and workbench code from your everyday computer. A Python environment isolates packages; it does not isolate the operating system. Keep the server and browser inside the VM, use NAT without lab port forwarding, and disable shared host folders and clipboard integration. VM isolation supplements package review and security updates.
 
-The current automatic installer requires a Windows x64 guest with Python 3.12. VM-specific execution has not been verified here. The existing [VM guide](docs/wiki/Running-in-a-VM.md) also describes earlier Linux configurations; those historical model-environment recipes are not validation of this Windows dependency update.
+The current automatic installer requires a Windows x64 guest with Python 3.12. VM-specific execution has not been verified here. The existing [VM guide](../wiki/Running-in-a-VM.md) also describes earlier Linux configurations; those historical model-environment recipes are not validation of this Windows dependency update.
 
 ## Get the files
 
@@ -207,16 +207,16 @@ Use a fresh output name for each experiment. Stop the website with **Control+C**
 
 | Guide | Contents |
 |---|---|
-| [Language model workbook](course/SML-Lab-Zero-to-Hero.md) | Concepts, atlas, algorithms, and original language-model labs |
-| [Foundation builds](course/Expanded-Foundations.md) | 18 end-to-end builds and two concept lessons |
-| [Training and retrieval workbook](course/Building-Models-and-Retrieval.md) | Pretraining decisions, deep learning, neural builds, retrieval, and synthetic data |
-| [Synthetic data](course/Synthetic-Data.md) | Generation methods, quality checks, risks, and runnable comparisons |
-| [Modern language engineering](course/Modern-Language-Engineering.md) | 16 progressive lessons connecting architecture, post-training, evaluation, and serving |
-| [Landmark research](course/Research-Landmarks.md) | A research timeline with primary papers, explanations, and lesson links |
-| [Modern terminology](course/Modern-Glossary.md) | Every acronym on the Stanford overview, organized by engineering decision |
-| [Optional QLoRA extension](course/QLoRA-and-Cloud.md) | Real NormalFloat4 adaptation, hardware prerequisites, and a cloud cost worksheet |
-| [Additional build plans](course/Concept-Build-Plans.md) | Clearly labeled Concept projects |
-| [Vast.ai guide](course/Vast-ai-Lab.md) | Optional rental, hardware verification, private connection, cost, backup, and cleanup |
+| [Language model workbook](../../course/SML-Lab-Zero-to-Hero.md) | Concepts, atlas, algorithms, and original language-model labs |
+| [Foundation builds](../../course/Expanded-Foundations.md) | 18 end-to-end builds and two concept lessons |
+| [Training and retrieval workbook](../../course/Building-Models-and-Retrieval.md) | Pretraining decisions, deep learning, neural builds, retrieval, and synthetic data |
+| [Synthetic data](../../course/Synthetic-Data.md) | Generation methods, quality checks, risks, and runnable comparisons |
+| [Modern language engineering](../../course/Modern-Language-Engineering.md) | 16 progressive lessons connecting architecture, post-training, evaluation, and serving |
+| [Landmark research](../../course/Research-Landmarks.md) | A research timeline with primary papers, explanations, and lesson links |
+| [Modern terminology](../../course/Modern-Glossary.md) | Every acronym on the Stanford overview, organized by engineering decision |
+| [Optional QLoRA extension](../../course/QLoRA-and-Cloud.md) | Real NormalFloat4 adaptation, hardware prerequisites, and a cloud cost worksheet |
+| [Additional build plans](../../course/Concept-Build-Plans.md) | Clearly labeled Concept projects |
+| [Vast.ai guide](../../course/Vast-ai-Lab.md) | Optional rental, hardware verification, private connection, cost, backup, and cleanup |
 | [Verification](VERIFICATION.md) | What was actually run and what remains untested |
 
 The website is the best place to follow workbook links such as `#lesson/...` and `#ref/...`; those are application routes rather than GitHub page anchors. Markdown files remain useful for reading and exporting.
@@ -272,4 +272,4 @@ This update passed 62 course/server/setup tests on Windows; eight original model
 
 The repository excludes virtual environments, downloaded checkpoints, learner datasets and outputs, logs, credentials, and browser progress. Bundled third-party notices are retained. No project-wide open-source license has been selected; public visibility alone is not a blanket reuse license. Dependencies, downloaded models, and datasets retain their own licenses and usage conditions.
 
-Installation references: [Python on Windows](https://docs.python.org/3.12/using/windows.html), [Python on macOS](https://docs.python.org/3.12/using/mac.html), [Homebrew Python 3.12](https://formulae.brew.sh/formula/python@3.12), [Ubuntu Python 3.12 virtual environments](https://packages.ubuntu.com/noble/python3.12-venv), and the exact Windows artifact sources in [the hashed dependency lock](lab/requirements-windows-cpu.lock).
+Installation references: [Python on Windows](https://docs.python.org/3.12/using/windows.html), [Python on macOS](https://docs.python.org/3.12/using/mac.html), [Homebrew Python 3.12](https://formulae.brew.sh/formula/python@3.12), [Ubuntu Python 3.12 virtual environments](https://packages.ubuntu.com/noble/python3.12-venv), and the exact Windows artifact sources in [the hashed dependency lock](../../lab/requirements-windows-cpu.lock).

@@ -160,7 +160,7 @@ def main():
         'lab-workflow':{'title':'Run, compare, save, and explain','html':render((ROOT/'course/Lab-Workflow.md').read_text(encoding='utf-8'))},
         'build-plans':{'title':'More model build plans','html':render((ROOT/'course/Concept-Build-Plans.md').read_text(encoding='utf-8'))},
         'ml-atlas':{'title':'Machine learning atlas','html':render(atlas_markdown())},
-        'windows':{'title':'Windows installation','html':render((ROOT/'WINDOWS-SETUP.md').read_text(encoding='utf-8'))},
+        'windows':{'title':'Windows installation','html':render((ROOT/'docs/upstream-archive/WINDOWS-SETUP.md').read_text(encoding='utf-8'))},
         'foundations':{'title':'Start with the concepts','html':section('Before the laboratories','A decision algorithm','The learning algorithm')},
         'families':{'title':'Language model atlas','html':render('**Concept** — A representative map of language modeling within machine learning. Implementation links state exactly which exercises run in this package.')+section('Language models are machine learning','Model families explained','How specialization','Reference map')},
         'glossary':{'title':'Every abbreviation, explained','html':render(glossary)},

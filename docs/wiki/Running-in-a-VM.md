@@ -74,4 +74,4 @@ The host having an NVIDIA GPU does not automatically expose CUDA to its guest. O
 - [Oracle VirtualBox networking](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html): NAT and port-forwarding behavior. Other hypervisors have their own settings.
 - [PyTorch installation commands](https://docs.pytorch.org/get-started/previous-versions/): platform-specific CPU packages for the pinned version; availability is not a security endorsement.
 - [Ubuntu 24.04 Python virtual-environment package](https://packages.ubuntu.com/noble/python3.12-venv).
-- Repository evidence: [server.py](../../server.py), [language-model runtime](../../lab/lab.py), [Foundations runtime](../../lab/foundations.py), [modern teaching runtime](../../lab/modern_lab.py), and [historical verification](../../VERIFICATION.md).
+- Repository evidence: [server.py](../../server.py), [language-model runtime](../../lab/lab.py), [Foundations runtime](../../lab/foundations.py), [modern teaching runtime](../../lab/modern_lab.py), and [historical verification](../upstream-archive/VERIFICATION.md).

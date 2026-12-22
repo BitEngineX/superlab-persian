@@ -9,7 +9,7 @@ This repository is an **unofficial Persian translation and right-to-left interfa
 [`zelicerica/machine-learning-super-lab`](https://github.com/zelicerica/machine-learning-super-lab).
 All original course content, lessons, Python labs, diagrams and media are the work of
 **zelicerica**; the unmodified English source is preserved in `content/course.en.json` and
-`README.upstream.en.md`.
+`docs/upstream-archive/README.upstream.en.md`.
 
 * Upstream author: **zelicerica** — <https://github.com/zelicerica/machine-learning-super-lab>
 * Original title: *Machine Learning Super Lab — Understand it. Run it. Prove it.*

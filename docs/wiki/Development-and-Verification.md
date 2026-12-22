@@ -14,7 +14,7 @@ python build_course.py
 
 Use `.venv\Scripts\python.exe` on Windows or `.venv/bin/python` on macOS/Linux in place of `python` when the shell does not already select the correct environment. Optional JavaScript syntax check: `node --check public/app.js`. Node.js is not required to run the course.
 
-The previous release passed 39 automated checks and browser training/reload checks on Linux. Windows and macOS installation instructions are documented, but full native model runs on those systems were not executed in that verification. See [VERIFICATION.md](../../VERIFICATION.md) for the latest exact record. Pinned dependencies aid reproducibility and are not a claim to be the newest available versions.
+The previous release passed 39 automated checks and browser training/reload checks on Linux. Windows and macOS installation instructions are documented, but full native model runs on those systems were not executed in that verification. See [VERIFICATION.md](../upstream-archive/VERIFICATION.md) for the latest exact record. Pinned dependencies aid reproducibility and are not a claim to be the newest available versions.
 
 The repository excludes virtual environments, downloaded checkpoints, learner datasets and outputs, logs, credentials, and browser progress. Bundled third-party notices are retained. No project-wide open-source license has been selected; public visibility alone is not a blanket reuse license. Dependencies, downloaded models, and datasets retain their own licenses and usage conditions.
 
