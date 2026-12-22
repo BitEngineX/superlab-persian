@@ -14,10 +14,12 @@ jobs:
     name: Server tests (Python)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Install test runner
+        run: python -m pip install --quiet pytest
       - name: Run server tests
         run: python -m pytest tests/test_server.py -q
 
@@ -25,7 +27,7 @@ jobs:
     name: Content and interface checks (Node)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -40,8 +42,8 @@ jobs:
     name: Rebuild Persian content
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Build course.json from translations
