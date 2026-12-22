@@ -37,7 +37,7 @@
 | `translations/**` | دادهٔ ترجمهٔ فارسی درس‌ها، مراجع و متن SVG |
 | `tools/build_fa.py`, `tools/fa_fragments.py`, `tools/fa_svg.py`, `tools/fa_png.py`, `tools/i18n_ui_*.py` | ابزار ساخت، اعتبارسنجی و ترجمهٔ تصاویر |
 | `public/persian.css` | لایهٔ ظاهری RTL و تایپوگرافی فارسی |
-| `README.md`, `README-FA.md`, `NOTICE.md`, `docs/TRANSLATION-STATUS.md` | مستندات فارسی |
+| `README.md`, `NOTICE.md`, `docs/TRANSLATION-STATUS.md` | مستندات فارسی |
 
 هیچ‌یک از این فایل‌ها مجوز MIT را به کد یا متن پروژهٔ اصلی تعمیم نمی‌دهد.
 

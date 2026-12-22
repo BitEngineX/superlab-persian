@@ -11,7 +11,7 @@ of the files identified as original work of this repository — namely:
   * tools/build_fa.py, tools/fa_fragments.py, tools/fa_svg.py,
     tools/fa_png.py, tools/i18n_ui_*.py
   * public/persian.css
-  * README.md, README-FA.md, NOTICE.md, docs/TRANSLATION-STATUS.md
+  * README.md, NOTICE.md, docs/TRANSLATION-STATUS.md
 
 to deal in those files without restriction, including without limitation the
 rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
