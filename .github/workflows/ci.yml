@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  server-tests:
+    name: Server tests (Python)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run server tests
+        run: python -m pytest tests/test_server.py -q
+
+  content-checks:
+    name: Content and interface checks (Node)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install DOM test dependency
+        run: npm install --no-save --no-audit --no-fund jsdom
+      - name: Course routes, diagrams and references
+        run: node tests/check_course_dom.cjs
+      - name: Transformer explorer
+        run: node tests/check_transformer.cjs
+
+  translation-build:
+    name: Rebuild Persian content
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build course.json from translations
+        run: python tools/build_fa.py
+      - name: SVG text translation must stay idempotent
+        run: python tools/fa_svg.py
+      - name: Committed output must match the translation sources
+        run: |
+          if ! git diff --quiet -- public/course.json public/images; then
+            echo "::error::public/course.json or the illustrations are out of date. Run tools/build_fa.py and tools/fa_svg.py, then commit."
+            git --no-pager diff --stat
+            exit 1
+          fi

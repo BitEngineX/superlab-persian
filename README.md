@@ -7,6 +7,7 @@
 سایت آموزشی محلی یادگیری ماشین، کامل فارسی و راست‌به‌چپ
 ۵۹ درس تعاملی · ۱۷ راهنمای مرجع · ۲۸ تصویر آموزشی · آزمایش‌های پایتون قابل اجرا
 
+[![CI](https://github.com/BitEngineX/superlab-persian/actions/workflows/ci.yml/badge.svg)](https://github.com/BitEngineX/superlab-persian/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![RTL](https://img.shields.io/badge/رابط-RTL%20فارسی-0ea5e9)](https://github.com/BitEngineX/superlab-persian)
 [![Font](https://img.shields.io/badge/قلم-وزیرمتن-7c3aed)](https://github.com/rastikerdar/vazirmatn)
