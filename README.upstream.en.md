@@ -2,7 +2,8 @@
 > This file preserves the **original English README** of the upstream project
 > [`zelicerica/machine-learning-super-lab`](https://github.com/zelicerica/machine-learning-super-lab)
 > so authorship and unchanged content stay visible. The primary README of this
-> repository is the Persian one: [`README.md`](README.md).
+> repository is the Persian one: [`README.md`](README.md), and every user-facing document in this
+> repository is written in Persian on purpose.
 > All upstream copyright belongs to the original author; see [`NOTICE.md`](NOTICE.md).
 >
 > این فایل، **README اصلی انگلیسی** پروژهٔ بالادست را دست‌نخورده نگه می‌دارد تا نویسندگی و

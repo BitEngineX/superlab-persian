@@ -1,4 +1,4 @@
-# اعلان منبع و حق نشر — Attribution & Copyright Notice
+# اعلان منبع و حق نشر
 
 ## ۱) این پروژه چیست؟
 
@@ -14,7 +14,7 @@
 * نویسندهٔ اصلی: **zelicerica** — <https://github.com/zelicerica/machine-learning-super-lab>
 * عنوان اصلی: *Machine Learning Super Lab — Understand it. Run it. Prove it.*
 * متن اصلی انگلیسی پروژه، دست‌نخورده در همین مخزن نگه داشته شده است:
-  `content/course.en.json` و `README.en.md`
+  `content/course.en.json` و `README.upstream.en.md`
 
 ## ۲) وضعیت مجوز پروژهٔ اصلی
 
@@ -74,21 +74,7 @@
 
 ---
 
-# English summary
+## ۶) نسخهٔ انگلیسی این اعلان
 
-This repository is an **unofficial Persian translation and RTL interface** for
-[`zelicerica/machine-learning-super-lab`](https://github.com/zelicerica/machine-learning-super-lab).
-All original course content, lessons, Python labs, diagrams and media are the
-work of **zelicerica**; the unmodified English source is preserved in
-`content/course.en.json` and `README.en.md`.
-
-The upstream repository **publishes no license**, so all upstream rights are
-reserved by its author. This translation is shared for educational use by
-Persian speakers only, with full attribution. If the author or any rights
-holder objects, the affected content will be removed or the repository made
-private within **72 hours** of notice — open an issue in this repository.
-
-The MIT license in [`LICENSE`](LICENSE) covers **only** the original
-localization work listed in section 3. It does not extend to upstream code or
-text. Third-party assets keep their own licenses: Vazirmatn (SIL OFL 1.1),
-Mermaid (MIT), Python dependencies (theirs).
+برای نویسندهٔ اصلی و هر صاحب حق که انگلیسی را ترجیح می‌دهد، همین اعلان به انگلیسی هم آمده است:
+[`NOTICE.en.md`](NOTICE.en.md)
