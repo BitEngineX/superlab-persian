@@ -51,6 +51,10 @@ const dom=new JSDOM('<main><div class="lesson-layout"><article class="reading"><
 let available=true,width=950,frames=new Map(),frameId=0,draws=[],observerDisconnected=0;
 const context={clearRect(){draws=[]},moveTo(...v){draws.push(['move',...v])},lineTo(...v){draws.push(['line',...v])},fillText(...v){draws.push(['text',...v])},measureText(s){return{width:s.length*6}},setTransform(){},beginPath(){},stroke(){},fill(){},closePath(){},setLineDash(){},fillRect(){}};
 w.HTMLCanvasElement.prototype.getContext=()=>available?context:null;
+// The pointer events below are synthetic, so no pointer is ever "active". Stub capture
+// so the result does not depend on whether this jsdom version implements it.
+const captured=new Set();
+Object.assign(w.HTMLCanvasElement.prototype,{setPointerCapture(id){captured.add(id)},hasPointerCapture:id=>captured.has(id),releasePointerCapture(id){captured.delete(id)}});
 w.HTMLElement.prototype.getBoundingClientRect=()=>({width,height:570,left:0,top:0});
 w.requestAnimationFrame=fn=>{frames.set(++frameId,fn);return frameId};w.cancelAnimationFrame=id=>frames.delete(id);
 w.ResizeObserver=class{constructor(fn){this.fn=fn}observe(){this.fn()}disconnect(){observerDisconnected++}};

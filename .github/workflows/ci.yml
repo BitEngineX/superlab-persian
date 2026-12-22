@@ -38,7 +38,7 @@ jobs:
         with:
           node-version: '24'
       - name: Install DOM test dependency
-        run: npm install --no-save --no-audit --no-fund jsdom
+        run: npm install --no-save --no-audit --no-fund jsdom@31
       - name: Course routes, diagrams and references
         run: node tests/check_course_dom.cjs
       - name: Transformer explorer

@@ -137,7 +137,7 @@ pip install -r lab/requirements.txt -r lab/requirements-foundations.txt pytest
 python3 -m pytest tests                      # ۶۲ آزمون: سرور، محتوا و کد آزمایشگاه‌ها
 python3 tests/security_compatibility.py --output runs/compat-check   # آموزش و بارگذاری دوبارهٔ یک آداپتر کوچک
 
-npm install --no-save jsdom
+npm install --no-save jsdom@31               # Node 24
 node tests/check_course_dom.cjs              # ۷۶ مسیر، ۶۹ نمودار
 node tests/check_transformer.cjs             # کاوشگر ترنسفورمر
 ```
