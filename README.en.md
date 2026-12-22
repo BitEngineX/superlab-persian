@@ -1,3 +1,13 @@
+> **Note / یادداشت**
+> This file preserves the **original English README** of the upstream project
+> [`zelicerica/machine-learning-super-lab`](https://github.com/zelicerica/machine-learning-super-lab)
+> so authorship and unchanged content stay visible. The primary README of this
+> repository is the Persian one: [`README.md`](README.md).
+> All upstream copyright belongs to the original author; see [`NOTICE.md`](NOTICE.md).
+>
+> این فایل، **README اصلی انگلیسی** پروژهٔ بالادست را دست‌نخورده نگه می‌دارد تا نویسندگی و
+> محتوای بدون تغییر روشن بماند. راهنمای اصلی این مخزن، نسخهٔ فارسی [`README.md`](README.md) است.
+
 # Machine Learning Super Lab
 
 **Understand it. Run it. Prove it.** A local website for learning machine learning through explanations, visual algorithms, executable Python experiments, and evidence-based assessments.
